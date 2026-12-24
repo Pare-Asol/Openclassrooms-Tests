@@ -1,5 +1,5 @@
 <div class="app">
-  <mat-toolbar color="primary" fxLayout="row" fxLayoutAlign="space-between center">
+  <mat-toolbar class="space-between" color="primary" fxLayout="row" fxLayoutAlign="space-between center">
     <span>Yoga app</span>
     @if ($isLogged() | async) {
       <div>
@@ -9,8 +9,8 @@
       </div>
     } @else {
       <div>
-        <a  routerLink="/login" routerLinkActive="active" class="link">Login</a>
-        <a routerLink="/register" routerLinkActive="active" class="link">Register</a>
+        <a  routerLink="/login" routerLinkActive="active" class="link white-text">Login</a>
+        <a routerLink="/register" routerLinkActive="active" class="link white-text">Register</a>
       </div>
     }
   </mat-toolbar>
