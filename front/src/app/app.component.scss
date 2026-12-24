@@ -8,4 +8,13 @@
     .link + .link {
         margin-left: 10px;
     }
+
+    .space-between {
+        display: flex;
+        justify-content: space-between;
+    }
+
+    .white-text {
+        color: white;
+    }
 }
