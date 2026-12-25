@@ -15,7 +15,7 @@
     </mat-card-title>
     @if (sessionForm) {
       <mat-card-content>
-        <form class="mt2" fxLayout="column" [formGroup]="sessionForm" (ngSubmit)="submit()">
+        <form class="mt2" fxLayout="column" [formGroup]="sessionForm" (ngSubmit)="submit()" class="column">
           <mat-form-field appearance="outline" class="" fxFlex>
             <mat-label>Name</mat-label>
             <input matInput formControlName="name">
@@ -24,7 +24,7 @@
             <mat-label>Date</mat-label>
             <input matInput type="date" formControlName="date">
           </mat-form-field>
-          <mat-form-field appearance="outline">
+          <mat-form-field appearance="outline" class="column">
             <mat-label>Teacher</mat-label>
             <mat-select ngDefaultControl formControlName="teacher_id">
               @for (teacher of teachers$ | async; track teacher.id) {

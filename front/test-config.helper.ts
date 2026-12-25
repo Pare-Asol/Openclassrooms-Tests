@@ -1,13 +1,17 @@
-import { TestBed } from '@angular/core/testing';
+import { Provider } from "@angular/core";
+import { TestBed } from "@angular/core/testing";
 
 type CompilerOptions = Partial<{
-  providers: any[];
+  providers: Provider[];
   useJit: boolean;
   preserveWhitespaces: boolean;
 }>;
 export type ConfigureFn = (testBed: typeof TestBed) => void;
 
-export const configureTests = (configure: ConfigureFn, compilerOptions: CompilerOptions = {}) => {
+export const configureTests = (
+  configure: ConfigureFn,
+  compilerOptions: CompilerOptions = {},
+) => {
   const compilerConfig: CompilerOptions = {
     preserveWhitespaces: false,
     ...compilerOptions,
