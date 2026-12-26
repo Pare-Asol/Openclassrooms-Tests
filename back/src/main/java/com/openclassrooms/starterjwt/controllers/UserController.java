@@ -1,5 +1,6 @@
 package com.openclassrooms.starterjwt.controllers;
 
+import com.openclassrooms.starterjwt.dto.UserDto;
 import com.openclassrooms.starterjwt.exception.NotFoundException;
 import com.openclassrooms.starterjwt.mapper.UserMapper;
 import com.openclassrooms.starterjwt.models.User;
@@ -30,30 +31,13 @@ public class UserController {
     }
 
     @GetMapping("/{id}")
-    public ResponseEntity<?> findById(@PathVariable("id") Long id) {
+    public ResponseEntity<UserDto> findById(@PathVariable("id") Long id) {
         User user = this.userService.findById(id);
-
-        if (user == null) {
-            return ResponseEntity.notFound().build();
-        }
-
         return ResponseEntity.ok().body(this.userMapper.toDto(user));
     }
 
     @DeleteMapping("{id}")
-    public ResponseEntity<?> save(@PathVariable("id") Long id) {
-        User user = this.userService.findById(id);
-
-        if (user == null) {
-            throw new NotFoundException();
-        }
-
-        UserDetails userDetails = (UserDetails) SecurityContextHolder.getContext().getAuthentication().getPrincipal();
-
-        if (!Objects.equals(userDetails.getUsername(), user.getEmail())) {
-            throw new AccessDeniedException("Cannot delete another user's account");
-        }
-
+    public ResponseEntity<Iterable<UserDto>> delete(@PathVariable("id") Long id) {
         this.userService.delete(id);
         return ResponseEntity.ok().build();
     }
