@@ -1,5 +1,7 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
-import { expect } from '@jest/globals';
+import { expect, jest } from "@jest/globals";
+import { SessionService } from "../../core/service/session.service";
+import { Router } from "@angular/router";
 
 import { NotFoundComponent } from './not-found.component';
 
@@ -9,7 +11,7 @@ describe('NotFoundComponent', () => {
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      declarations: [ NotFoundComponent ]
+      imports: [ NotFoundComponent ]
     })
     .compileComponents();
 
