@@ -3,7 +3,6 @@ package com.openclassrooms.starterjwt.controllers;
 
 import com.openclassrooms.starterjwt.dto.SessionDto;
 import com.openclassrooms.starterjwt.mapper.SessionMapper;
-import com.openclassrooms.starterjwt.models.Session;
 import com.openclassrooms.starterjwt.services.SessionService;
 import jakarta.validation.Valid;
 import org.springframework.http.ResponseEntity;
@@ -33,26 +32,26 @@ public class SessionController {
 
     @GetMapping("/{id}")
     public ResponseEntity<SessionDto> findById(@PathVariable("id") Long id) {
-        Session session = this.sessionService.getById(id);
-        return ResponseEntity.ok().body(this.sessionMapper.toDto(session));
+        SessionDto session = this.sessionService.getById(id);
+        return ResponseEntity.ok().body(session);
     }
 
     @GetMapping()
     public ResponseEntity<List<SessionDto>> findAll() {
-        List<Session> sessions = this.sessionService.findAll();
-        return ResponseEntity.ok().body(this.sessionMapper.toDto(sessions));
+        List<SessionDto> sessions = this.sessionService.findAll();
+        return ResponseEntity.ok().body(sessions);
     }
 
     @PostMapping()
     public ResponseEntity<SessionDto> create(@Valid @RequestBody SessionDto sessionDto) {
-        Session session = this.sessionService.create(this.sessionMapper.toEntity(sessionDto));
-        return ResponseEntity.ok().body(this.sessionMapper.toDto(session));
+        SessionDto session = this.sessionService.create(this.sessionMapper.toEntity(sessionDto));
+        return ResponseEntity.ok().body(session);
     }
 
     @PutMapping("{id}")
     public ResponseEntity<SessionDto> update(@PathVariable("id") Long id, @Valid @RequestBody SessionDto sessionDto) {
-        Session session = this.sessionService.update(id, this.sessionMapper.toEntity(sessionDto));
-        return ResponseEntity.ok().body(this.sessionMapper.toDto(session));
+        SessionDto session = this.sessionService.update(id, this.sessionMapper.toEntity(sessionDto));
+        return ResponseEntity.ok().body(session);
     }
 
     @DeleteMapping("/{id}")

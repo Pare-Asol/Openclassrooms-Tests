@@ -1,7 +1,9 @@
 package com.openclassrooms.starterjwt.services;
 
+import com.openclassrooms.starterjwt.dto.SessionDto;
 import com.openclassrooms.starterjwt.exception.BadRequestException;
 import com.openclassrooms.starterjwt.exception.NotFoundException;
+import com.openclassrooms.starterjwt.mapper.SessionMapper;
 import com.openclassrooms.starterjwt.models.Session;
 import com.openclassrooms.starterjwt.models.User;
 import com.openclassrooms.starterjwt.repository.SessionRepository;
@@ -9,21 +11,22 @@ import com.openclassrooms.starterjwt.repository.UserRepository;
 import org.springframework.stereotype.Service;
 
 import java.util.List;
-import java.util.stream.Collectors;
 
 @Service
 public class SessionService {
     private final SessionRepository sessionRepository;
 
+    private final SessionMapper sessionMapper;
     private final UserRepository userRepository;
 
-    public SessionService(SessionRepository sessionRepository, UserRepository userRepository) {
+    public SessionService(SessionRepository sessionRepository, UserRepository userRepository, SessionMapper sessionMapper) {
         this.sessionRepository = sessionRepository;
         this.userRepository = userRepository;
+        this.sessionMapper = sessionMapper;
     }
 
-    public Session create(Session session) {
-        return this.sessionRepository.save(session);
+    public SessionDto  create(Session session) {
+        return sessionMapper.toDto(this.sessionRepository.save(session));
     }
 
     public void delete(Long id) {
@@ -31,17 +34,20 @@ public class SessionService {
         this.sessionRepository.deleteById(id);
     }
 
-    public List<Session> findAll() {
-        return this.sessionRepository.findAll();
+    public List<SessionDto> findAll() {
+        List<Session> sessions = this.sessionRepository.findAll();
+        return sessions.stream().map(sessionMapper::toDto).toList();
     }
 
-    public Session getById(Long id) {
-        return this.sessionRepository.findById(id).orElseThrow(NotFoundException::new);
+    public SessionDto getById(Long id) {
+        Session session = this.sessionRepository.findById(id).orElseThrow(NotFoundException::new);
+        return this.sessionMapper.toDto(session);
     }
 
-    public Session update(Long id, Session session) {
+    public SessionDto update(Long id, Session session) {
         session.setId(id);
-        return this.sessionRepository.save(session);
+        Session sessionSaved = this.sessionRepository.save(session);
+        return this.sessionMapper.toDto(sessionSaved);
     }
 
     public void participate(Long id, Long userId) {
@@ -72,7 +78,7 @@ public class SessionService {
             throw new BadRequestException();
         }
 
-        session.setUsers(session.getUsers().stream().filter(user -> !user.getId().equals(userId)).collect(Collectors.toList()));
+        session.setUsers(session.getUsers().stream().filter(user -> !user.getId().equals(userId)).toList());
 
         this.sessionRepository.save(session);
     }
