@@ -4,7 +4,7 @@
     @if ($isLogged() | async) {
       <div>
         <span routerLink="sessions" class="link">Sessions</span>
-        <span routerLink="me" class="link">Account</span>
+        <span data-cy="me" routerLink="me" class="link">Account</span>
         <span tabindex="0" (keydown.enter)="logout()" (click)="logout()" class="link">Logout</span>
       </div>
     } @else {

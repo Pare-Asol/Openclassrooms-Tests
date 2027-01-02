@@ -385,35 +385,35 @@
       }
     },
     "s": {
-      "0": 1,
-      "1": 1,
-      "2": 1,
-      "3": 32,
-      "4": 1,
-      "5": 1,
-      "6": 1,
-      "7": 0,
-      "8": 0,
-      "9": 0,
-      "10": 1,
-      "11": 1,
-      "12": 1,
-      "13": 1,
-      "14": 1
+      "0": 8,
+      "1": 8,
+      "2": 8,
+      "3": 449,
+      "4": 7,
+      "5": 7,
+      "6": 7,
+      "7": 1,
+      "8": 1,
+      "9": 1,
+      "10": 8,
+      "11": 8,
+      "12": 8,
+      "13": 8,
+      "14": 8
     },
     "f": {
-      "0": 1,
-      "1": 1,
-      "2": 32,
-      "3": 1,
-      "4": 0,
-      "5": 1,
-      "6": 1
+      "0": 8,
+      "1": 8,
+      "2": 449,
+      "3": 7,
+      "4": 1,
+      "5": 8,
+      "6": 8
     },
     "b": {
       "0": [
-        1,
-        1
+        8,
+        8
       ]
     },
     "inputSourceMap": {
@@ -735,32 +735,32 @@
       }
     },
     "s": {
-      "0": 1,
-      "1": 1,
-      "2": 1,
-      "3": 1,
+      "0": 8,
+      "1": 8,
+      "2": 8,
+      "3": 10,
       "4": 0,
       "5": 0,
-      "6": 1,
-      "7": 1,
-      "8": 1,
-      "9": 1,
-      "10": 1
+      "6": 10,
+      "7": 8,
+      "8": 8,
+      "9": 8,
+      "10": 8
     },
     "f": {
-      "0": 1,
-      "1": 1,
-      "2": 1,
-      "3": 1
+      "0": 8,
+      "1": 8,
+      "2": 10,
+      "3": 8
     },
     "b": {
       "0": [
         0,
-        1
+        10
       ],
       "1": [
-        1,
-        1
+        8,
+        8
       ]
     },
     "inputSourceMap": {
@@ -1082,32 +1082,32 @@
       }
     },
     "s": {
-      "0": 1,
-      "1": 1,
-      "2": 1,
-      "3": 1,
+      "0": 8,
+      "1": 7,
+      "2": 7,
+      "3": 9,
       "4": 0,
       "5": 0,
-      "6": 1,
-      "7": 1,
-      "8": 1,
-      "9": 1,
-      "10": 1
+      "6": 9,
+      "7": 8,
+      "8": 7,
+      "9": 8,
+      "10": 8
     },
     "f": {
-      "0": 1,
-      "1": 1,
-      "2": 1,
-      "3": 1
+      "0": 8,
+      "1": 7,
+      "2": 9,
+      "3": 7
     },
     "b": {
       "0": [
         0,
-        1
+        9
       ],
       "1": [
-        1,
-        1
+        7,
+        7
       ]
     },
     "inputSourceMap": {
@@ -1397,27 +1397,27 @@
       }
     },
     "s": {
-      "0": 1,
-      "1": 0,
-      "2": 0,
-      "3": 0,
-      "4": 0,
-      "5": 1,
-      "6": 0,
-      "7": 1,
-      "8": 1
+      "0": 8,
+      "1": 2,
+      "2": 2,
+      "3": 2,
+      "4": 1,
+      "5": 8,
+      "6": 2,
+      "7": 8,
+      "8": 8
     },
     "f": {
-      "0": 1,
-      "1": 0,
-      "2": 0,
-      "3": 0,
-      "4": 0
+      "0": 8,
+      "1": 2,
+      "2": 2,
+      "3": 1,
+      "4": 2
     },
     "b": {
       "0": [
-        0,
-        0
+        2,
+        2
       ]
     },
     "inputSourceMap": {
@@ -1614,22 +1614,22 @@
       }
     },
     "s": {
-      "0": 1,
-      "1": 1,
-      "2": 1,
-      "3": 3,
-      "4": 1,
-      "5": 1,
-      "6": 1
+      "0": 8,
+      "1": 8,
+      "2": 8,
+      "3": 31,
+      "4": 8,
+      "5": 8,
+      "6": 8
     },
     "f": {
-      "0": 1,
-      "1": 3
+      "0": 8,
+      "1": 31
     },
     "b": {
       "0": [
-        3,
-        3
+        31,
+        31
       ]
     },
     "inputSourceMap": {
@@ -3207,145 +3207,145 @@
       }
     },
     "s": {
-      "0": 0,
-      "1": 0,
-      "2": 0,
-      "3": 0,
-      "4": 0,
-      "5": 0,
-      "6": 0,
-      "7": 0,
-      "8": 0,
-      "9": 0,
-      "10": 0,
-      "11": 0,
-      "12": 0,
-      "13": 0,
-      "14": 0,
-      "15": 0,
-      "16": 0,
-      "17": 0,
-      "18": 0,
-      "19": 0,
-      "20": 0,
-      "21": 0,
-      "22": 0,
-      "23": 0,
-      "24": 0,
-      "25": 0,
-      "26": 0,
-      "27": 0,
-      "28": 0,
-      "29": 0,
-      "30": 0,
-      "31": 0,
-      "32": 0,
-      "33": 0,
-      "34": 0,
-      "35": 0,
-      "36": 0,
-      "37": 0,
-      "38": 0,
-      "39": 0,
-      "40": 0,
-      "41": 0,
-      "42": 0,
-      "43": 0,
-      "44": 0,
-      "45": 0,
-      "46": 0,
-      "47": 0,
-      "48": 0,
-      "49": 0,
-      "50": 0,
-      "51": 0,
-      "52": 0,
-      "53": 1,
-      "54": 0,
-      "55": 0,
-      "56": 0,
-      "57": 0,
-      "58": 0,
-      "59": 0,
-      "60": 0,
+      "0": 2,
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 3,
+      "5": 1,
+      "6": 1,
+      "7": 1,
+      "8": 1,
+      "9": 1,
+      "10": 1,
+      "11": 1,
+      "12": 1,
+      "13": 1,
+      "14": 1,
+      "15": 1,
+      "16": 1,
+      "17": 1,
+      "18": 1,
+      "19": 1,
+      "20": 5,
+      "21": 2,
+      "22": 2,
+      "23": 2,
+      "24": 2,
+      "25": 2,
+      "26": 2,
+      "27": 2,
+      "28": 2,
+      "29": 2,
+      "30": 2,
+      "31": 2,
+      "32": 2,
+      "33": 2,
+      "34": 2,
+      "35": 2,
+      "36": 2,
+      "37": 2,
+      "38": 2,
+      "39": 2,
+      "40": 2,
+      "41": 5,
+      "42": 3,
+      "43": 3,
+      "44": 3,
+      "45": 3,
+      "46": 3,
+      "47": 3,
+      "48": 3,
+      "49": 3,
+      "50": 3,
+      "51": 3,
+      "52": 3,
+      "53": 8,
+      "54": 2,
+      "55": 2,
+      "56": 2,
+      "57": 2,
+      "58": 2,
+      "59": 2,
+      "60": 2,
       "61": 0,
-      "62": 0,
-      "63": 0,
-      "64": 0,
-      "65": 0,
-      "66": 1,
-      "67": 0,
-      "68": 1,
-      "69": 0,
-      "70": 0,
-      "71": 0,
+      "62": 1,
+      "63": 1,
+      "64": 1,
+      "65": 1,
+      "66": 8,
+      "67": 2,
+      "68": 8,
+      "69": 7,
+      "70": 2,
+      "71": 2,
       "72": 0,
-      "73": 0,
-      "74": 0,
-      "75": 0,
-      "76": 0,
-      "77": 0,
-      "78": 0,
-      "79": 0,
-      "80": 0,
-      "81": 0,
-      "82": 0,
-      "83": 0,
-      "84": 0,
-      "85": 1
+      "73": 2,
+      "74": 2,
+      "75": 2,
+      "76": 2,
+      "77": 2,
+      "78": 2,
+      "79": 2,
+      "80": 2,
+      "81": 2,
+      "82": 7,
+      "83": 5,
+      "84": 5,
+      "85": 8
     },
     "f": {
-      "0": 0,
-      "1": 0,
-      "2": 0,
-      "3": 0,
-      "4": 1,
-      "5": 0,
-      "6": 0,
-      "7": 0,
+      "0": 2,
+      "1": 3,
+      "2": 1,
+      "3": 5,
+      "4": 8,
+      "5": 2,
+      "6": 2,
+      "7": 2,
       "8": 0,
-      "9": 0,
-      "10": 0,
-      "11": 0,
-      "12": 0,
+      "9": 1,
+      "10": 1,
+      "11": 2,
+      "12": 7,
       "13": 0
     },
     "b": {
       "0": [
-        0,
-        0
+        1,
+        1
       ],
       "1": [
-        0,
-        0
+        1,
+        2
       ],
       "2": [
-        0,
-        0
+        2,
+        3
       ],
       "3": [
-        0,
-        0
+        3,
+        2
       ],
       "4": [
-        0,
-        0
+        1,
+        2
       ],
       "5": [
-        0,
-        0
+        2,
+        2
       ],
       "6": [
-        0,
-        0
+        2,
+        5
       ],
       "7": [
-        0,
-        0
+        5,
+        2
       ],
       "8": [
-        0,
-        0
+        3,
+        2
       ]
     },
     "inputSourceMap": {
@@ -3439,13 +3439,13 @@
       ],
       "sourcesContent": [
         "import { Component, DestroyRef, OnInit, inject } from '@angular/core';\r\nimport { MatSnackBar } from '@angular/material/snack-bar';\r\nimport { Router } from '@angular/router';\r\nimport { User } from '../../core/models/user.interface';\r\nimport { SessionService } from '../../core/service/session.service';\r\nimport { UserService } from '../../core/service/user.service';\r\nimport { MaterialModule } from \"../../shared/material.module\";\r\nimport { CommonModule } from \"@angular/common\";\r\nimport { takeUntilDestroyed } from '@angular/core/rxjs-interop';\r\n\r\n@Component({\r\n  selector: 'app-me',\r\n  imports: [CommonModule, MaterialModule],\r\n  templateUrl: './me.component.html',\r\n  styleUrls: ['./me.component.scss']\r\n})\r\nexport class MeComponent implements OnInit {\r\n  private destroyRef = inject(DestroyRef);\r\n  private router = inject(Router);\r\n  private sessionService = inject(SessionService);\r\n  private matSnackBar = inject(MatSnackBar);\r\n  private userService = inject(UserService);\r\n  public user: User | undefined;\r\n\r\n\r\n  ngOnInit(): void {\r\n    this.userService\r\n      .getById(this.sessionService.sessionInformation!.id.toString())\r\n      .pipe(takeUntilDestroyed(this.destroyRef))\r\n      .subscribe((user: User) => this.user = user);\r\n  }\r\n\r\n  public back(): void {\r\n    window.history.back();\r\n  }\r\n\r\n  public delete(): void {\r\n    this.userService\r\n      .delete(this.sessionService.sessionInformation!.id.toString())\r\n      .pipe(takeUntilDestroyed(this.destroyRef))\r\n      .subscribe(() => {\r\n        this.matSnackBar.open(\"Your account has been deleted !\", 'Close', { duration: 3000 });\r\n        this.sessionService.logOut();\r\n        this.router.navigate(['/']);\r\n      })\r\n  }\r\n\r\n}\r\n",
-        "<div class=\"m3\">\r\n  <mat-card>\r\n    <mat-card-title>\r\n      <div fxLayout=\"row\" fxLayoutAlign=\"start center\">\r\n        <button mat-icon-button (click)=\"back()\">\r\n          <mat-icon>arrow_back</mat-icon>\r\n        </button>\r\n        <h1>User information</h1>\r\n      </div>\r\n    </mat-card-title>\r\n    <mat-card-content>\r\n      @if (user) {\r\n        <div fxLayout=\"column\" fxLayoutAlign=\"start center\">\r\n          <p>Name: {{ user.firstName }} {{ user.lastName | uppercase }}</p>\r\n          <p>Email: {{ user.email }}</p>\r\n          @if (user.admin) {\r\n            <p class=\"my2\">You are admin</p>\r\n          }\r\n          @else {\r\n            <div fxLayout=\"column\" class=\"my2\" fxLayoutAlign=\"center center\">\r\n              <p>Delete my account:</p>\r\n              <button mat-raised-button color=\"warn\" (click)=\"delete()\">\r\n                <mat-icon>delete</mat-icon>\r\n                <span class=\"ml1\">Supprimer</span>\r\n              </button>\r\n            </div>\r\n          }\r\n          <div fxLayoutAlign=\"space-between center\" class=\"p2 w100\">\r\n            <p><i>Create at: </i> {{ user.createdAt | date: 'longDate'}}</p>\r\n            <p><i>Last update: </i> {{ user.updatedAt| date: 'longDate'}}</p>\r\n          </div>\r\n        </div>\r\n      }\r\n    </mat-card-content>\r\n  </mat-card>\r\n</div>\r\n"
+        "<div class=\"m3\">\r\n  <mat-card>\r\n    <mat-card-title>\r\n      <div fxLayout=\"row\" fxLayoutAlign=\"start center\">\r\n        <button mat-icon-button (click)=\"back()\">\r\n          <mat-icon>arrow_back</mat-icon>\r\n        </button>\r\n        <h1>User information</h1>\r\n      </div>\r\n    </mat-card-title>\r\n    <mat-card-content>\r\n      @if (user) {\r\n        <div fxLayout=\"column\" fxLayoutAlign=\"start center\">\r\n          <p>Name: {{ user.firstName }} {{ user.lastName | uppercase }}</p>\r\n          <p>Email: {{ user.email }}</p>\r\n          @if (user.admin) {\r\n            <p class=\"my2\">You are admin</p>\r\n          }\r\n          @else {\r\n            <div fxLayout=\"column\" class=\"my2\" fxLayoutAlign=\"center center\">\r\n              <p>Delete my account:</p>\r\n              <button mat-raised-button color=\"warn\" (click)=\"delete()\">\r\n                <mat-icon>delete</mat-icon>\r\n                <span data-cy=\"delete\" class=\"ml1\">Supprimer</span>\r\n              </button>\r\n            </div>\r\n          }\r\n          <div fxLayoutAlign=\"space-between center\" class=\"p2 w100\">\r\n            <p><i>Create at: </i> {{ user.createdAt | date: 'longDate'}}</p>\r\n            <p><i>Last update: </i> {{ user.updatedAt| date: 'longDate'}}</p>\r\n          </div>\r\n        </div>\r\n      }\r\n    </mat-card-content>\r\n  </mat-card>\r\n</div>\r\n"
       ],
-      "mappings": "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",
+      "mappings": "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",
       "ignoreList": []
     },
     "_coverageSchema": "1a1c01bbd47fc00a2c39e90264f33305004495a9",
-    "hash": "4fda8f00ea3ecc9ae6fbc688315bc730935b1ffd"
+    "hash": "69c1d7996160a5e7881e11c6db09ff77765b1f2c"
   },
   "C:\\Users\\bouch\\Documents\\OpenClassroom\\projet_3_test\\Testez-et-am-liorez-une-application-full-stack\\front\\src\\app\\pages\\not-found\\not-found.component.ts": {
     "path": "C:\\Users\\bouch\\Documents\\OpenClassroom\\projet_3_test\\Testez-et-am-liorez-une-application-full-stack\\front\\src\\app\\pages\\not-found\\not-found.component.ts",
@@ -3690,18 +3690,18 @@
       }
     },
     "s": {
-      "0": 1,
-      "1": 1,
+      "0": 8,
+      "1": 8,
       "2": 0,
-      "3": 1,
+      "3": 8,
       "4": 0,
       "5": 0,
       "6": 0,
       "7": 0,
-      "8": 1
+      "8": 8
     },
     "f": {
-      "0": 1,
+      "0": 8,
       "1": 0,
       "2": 0
     },
@@ -4001,27 +4001,27 @@
       }
     },
     "s": {
-      "0": 1,
-      "1": 1,
-      "2": 1,
-      "3": 0,
-      "4": 1,
-      "5": 1,
-      "6": 1,
-      "7": 1,
-      "8": 1
+      "0": 8,
+      "1": 8,
+      "2": 8,
+      "3": 1,
+      "4": 7,
+      "5": 8,
+      "6": 8,
+      "7": 8,
+      "8": 8
     },
     "f": {
-      "0": 1,
-      "1": 1,
-      "2": 0,
-      "3": 1,
-      "4": 1
+      "0": 8,
+      "1": 8,
+      "2": 1,
+      "3": 7,
+      "4": 8
     },
     "b": {
       "0": [
-        1,
-        1
+        8,
+        8
       ]
     },
     "inputSourceMap": {
@@ -5197,74 +5197,74 @@
       "1": 0,
       "2": 0,
       "3": 0,
-      "4": 1,
-      "5": 1,
-      "6": 1,
-      "7": 1,
-      "8": 1,
-      "9": 1,
-      "10": 1,
-      "11": 1,
-      "12": 1,
-      "13": 1,
+      "4": 8,
+      "5": 9,
+      "6": 9,
+      "7": 9,
+      "8": 9,
+      "9": 9,
+      "10": 9,
+      "11": 9,
+      "12": 9,
+      "13": 7,
       "14": 0,
-      "15": 1,
-      "16": 1,
-      "17": 1,
-      "18": 1,
+      "15": 7,
+      "16": 7,
+      "17": 7,
+      "18": 7,
       "19": 0,
-      "20": 1,
-      "21": 1,
-      "22": 1,
-      "23": 30,
-      "24": 1,
-      "25": 1,
-      "26": 1,
-      "27": 1,
-      "28": 1,
-      "29": 1,
-      "30": 1,
-      "31": 1,
-      "32": 1,
-      "33": 1,
-      "34": 1,
-      "35": 1,
-      "36": 1,
-      "37": 2,
-      "38": 1,
-      "39": 1,
-      "40": 1,
-      "41": 1,
-      "42": 1,
-      "43": 1,
-      "44": 1,
-      "45": 1,
-      "46": 30,
-      "47": 29,
-      "48": 29,
-      "49": 29,
-      "50": 29,
-      "51": 29,
-      "52": 29,
-      "53": 29,
-      "54": 29,
-      "55": 29,
-      "56": 29,
-      "57": 29,
-      "58": 29,
-      "59": 1
+      "20": 8,
+      "21": 9,
+      "22": 8,
+      "23": 206,
+      "24": 9,
+      "25": 9,
+      "26": 9,
+      "27": 9,
+      "28": 9,
+      "29": 7,
+      "30": 9,
+      "31": 9,
+      "32": 9,
+      "33": 9,
+      "34": 9,
+      "35": 9,
+      "36": 9,
+      "37": 0,
+      "38": 9,
+      "39": 9,
+      "40": 9,
+      "41": 9,
+      "42": 9,
+      "43": 9,
+      "44": 9,
+      "45": 9,
+      "46": 206,
+      "47": 197,
+      "48": 197,
+      "49": 197,
+      "50": 197,
+      "51": 197,
+      "52": 197,
+      "53": 197,
+      "54": 197,
+      "55": 197,
+      "56": 197,
+      "57": 197,
+      "58": 197,
+      "59": 8
     },
     "f": {
       "0": 0,
-      "1": 1,
-      "2": 1,
-      "3": 1,
-      "4": 1,
+      "1": 8,
+      "2": 9,
+      "3": 7,
+      "4": 7,
       "5": 0,
-      "6": 1,
-      "7": 30,
-      "8": 1,
-      "9": 2
+      "6": 9,
+      "7": 206,
+      "8": 7,
+      "9": 0
     },
     "b": {
       "0": [
@@ -5273,31 +5273,31 @@
       ],
       "1": [
         0,
-        1
+        7
       ],
       "2": [
-        1,
-        1
+        9,
+        9
       ],
       "3": [
-        1,
-        29
+        9,
+        197
       ],
       "4": [
-        29,
-        1
+        197,
+        9
       ],
       "5": [
-        28,
-        1
+        197,
+        0
       ],
       "6": [
-        28,
-        1
+        197,
+        0
       ],
       "7": [
         0,
-        29
+        197
       ]
     },
     "inputSourceMap": {
@@ -6307,63 +6307,63 @@
       "1": 0,
       "2": 0,
       "3": 0,
-      "4": 1,
-      "5": 0,
-      "6": 0,
-      "7": 0,
-      "8": 0,
-      "9": 0,
-      "10": 0,
-      "11": 0,
-      "12": 0,
-      "13": 0,
+      "4": 8,
+      "5": 1,
+      "6": 1,
+      "7": 1,
+      "8": 1,
+      "9": 1,
+      "10": 1,
+      "11": 1,
+      "12": 1,
+      "13": 1,
       "14": 0,
-      "15": 1,
-      "16": 0,
-      "17": 1,
-      "18": 0,
-      "19": 0,
-      "20": 0,
-      "21": 0,
-      "22": 0,
-      "23": 0,
-      "24": 0,
-      "25": 0,
-      "26": 0,
-      "27": 0,
-      "28": 0,
-      "29": 0,
-      "30": 0,
-      "31": 0,
-      "32": 0,
-      "33": 0,
-      "34": 0,
-      "35": 0,
-      "36": 0,
-      "37": 0,
-      "38": 0,
-      "39": 0,
-      "40": 0,
-      "41": 0,
-      "42": 0,
-      "43": 0,
-      "44": 0,
-      "45": 0,
-      "46": 0,
-      "47": 0,
-      "48": 0,
-      "49": 1
+      "15": 8,
+      "16": 1,
+      "17": 8,
+      "18": 48,
+      "19": 1,
+      "20": 1,
+      "21": 1,
+      "22": 1,
+      "23": 1,
+      "24": 1,
+      "25": 1,
+      "26": 1,
+      "27": 1,
+      "28": 1,
+      "29": 1,
+      "30": 1,
+      "31": 1,
+      "32": 1,
+      "33": 1,
+      "34": 1,
+      "35": 1,
+      "36": 1,
+      "37": 1,
+      "38": 1,
+      "39": 1,
+      "40": 1,
+      "41": 1,
+      "42": 48,
+      "43": 47,
+      "44": 47,
+      "45": 47,
+      "46": 47,
+      "47": 47,
+      "48": 47,
+      "49": 8
     },
     "f": {
       "0": 0,
-      "1": 1,
-      "2": 0,
-      "3": 0,
-      "4": 0,
+      "1": 8,
+      "2": 1,
+      "3": 1,
+      "4": 1,
       "5": 0,
-      "6": 0,
-      "7": 0,
-      "8": 0
+      "6": 1,
+      "7": 48,
+      "8": 1
     },
     "b": {
       "0": [
@@ -6371,20 +6371,20 @@
         0
       ],
       "1": [
-        0,
-        0
+        1,
+        1
       ],
       "2": [
-        0,
-        0
+        1,
+        47
       ],
       "3": [
-        0,
-        0
+        47,
+        1
       ],
       "4": [
         0,
-        0
+        47
       ]
     },
     "inputSourceMap": {
@@ -6902,37 +6902,37 @@
       }
     },
     "s": {
-      "0": 1,
-      "1": 1,
-      "2": 1,
-      "3": 1,
-      "4": 0,
-      "5": 0,
-      "6": 0,
-      "7": 0,
+      "0": 8,
+      "1": 7,
+      "2": 7,
+      "3": 12,
+      "4": 3,
+      "5": 1,
+      "6": 2,
+      "7": 2,
       "8": 0,
       "9": 0,
-      "10": 1,
-      "11": 1,
-      "12": 1,
-      "13": 1
+      "10": 8,
+      "11": 7,
+      "12": 8,
+      "13": 8
     },
     "f": {
-      "0": 1,
-      "1": 1,
-      "2": 1,
-      "3": 0,
-      "4": 0,
-      "5": 0,
-      "6": 0,
+      "0": 8,
+      "1": 7,
+      "2": 12,
+      "3": 3,
+      "4": 1,
+      "5": 2,
+      "6": 2,
       "7": 0,
       "8": 0,
-      "9": 1
+      "9": 7
     },
     "b": {
       "0": [
-        1,
-        1
+        7,
+        7
       ]
     },
     "inputSourceMap": {
@@ -7155,7 +7155,7 @@
         },
         "end": {
           "line": 31,
-          "column": 36
+          "column": 37
         }
       },
       "18": {
@@ -7385,7 +7385,7 @@
         },
         "end": {
           "line": 58,
-          "column": 37
+          "column": 38
         }
       },
       "41": {
@@ -8428,142 +8428,142 @@
       }
     },
     "s": {
-      "0": 1,
-      "1": 0,
-      "2": 1,
-      "3": 0,
-      "4": 1,
-      "5": 0,
-      "6": 3,
-      "7": 1,
-      "8": 1,
-      "9": 1,
-      "10": 1,
-      "11": 1,
-      "12": 1,
-      "13": 0,
-      "14": 0,
-      "15": 0,
-      "16": 0,
-      "17": 0,
-      "18": 0,
-      "19": 0,
-      "20": 0,
-      "21": 0,
-      "22": 0,
-      "23": 0,
-      "24": 0,
-      "25": 0,
-      "26": 0,
-      "27": 0,
-      "28": 0,
-      "29": 0,
-      "30": 0,
-      "31": 0,
-      "32": 0,
-      "33": 0,
-      "34": 0,
-      "35": 0,
-      "36": 0,
-      "37": 0,
-      "38": 0,
-      "39": 0,
-      "40": 0,
-      "41": 0,
-      "42": 0,
-      "43": 0,
-      "44": 0,
-      "45": 0,
-      "46": 0,
-      "47": 0,
-      "48": 0,
-      "49": 0,
-      "50": 0,
-      "51": 0,
-      "52": 0,
-      "53": 0,
-      "54": 0,
-      "55": 0,
-      "56": 0,
-      "57": 0,
-      "58": 1,
-      "59": 1,
-      "60": 1,
-      "61": 1,
-      "62": 2,
-      "63": 1,
-      "64": 1,
-      "65": 1,
-      "66": 3,
-      "67": 1,
-      "68": 1,
-      "69": 1,
-      "70": 1,
-      "71": 1,
-      "72": 1,
-      "73": 1,
-      "74": 1,
-      "75": 1,
-      "76": 3,
-      "77": 2,
-      "78": 2,
-      "79": 2,
-      "80": 2,
-      "81": 1
+      "0": 8,
+      "1": 12,
+      "2": 8,
+      "3": 11,
+      "4": 8,
+      "5": 12,
+      "6": 33,
+      "7": 11,
+      "8": 11,
+      "9": 11,
+      "10": 11,
+      "11": 11,
+      "12": 11,
+      "13": 22,
+      "14": 11,
+      "15": 11,
+      "16": 11,
+      "17": 11,
+      "18": 11,
+      "19": 11,
+      "20": 22,
+      "21": 11,
+      "22": 11,
+      "23": 24,
+      "24": 12,
+      "25": 12,
+      "26": 12,
+      "27": 12,
+      "28": 12,
+      "29": 12,
+      "30": 12,
+      "31": 12,
+      "32": 12,
+      "33": 12,
+      "34": 12,
+      "35": 12,
+      "36": 12,
+      "37": 12,
+      "38": 12,
+      "39": 12,
+      "40": 12,
+      "41": 12,
+      "42": 12,
+      "43": 12,
+      "44": 12,
+      "45": 24,
+      "46": 12,
+      "47": 12,
+      "48": 12,
+      "49": 12,
+      "50": 12,
+      "51": 12,
+      "52": 12,
+      "53": 12,
+      "54": 12,
+      "55": 12,
+      "56": 12,
+      "57": 12,
+      "58": 8,
+      "59": 12,
+      "60": 12,
+      "61": 12,
+      "62": 36,
+      "63": 8,
+      "64": 12,
+      "65": 8,
+      "66": 36,
+      "67": 12,
+      "68": 12,
+      "69": 12,
+      "70": 12,
+      "71": 12,
+      "72": 12,
+      "73": 12,
+      "74": 12,
+      "75": 12,
+      "76": 36,
+      "77": 24,
+      "78": 24,
+      "79": 24,
+      "80": 24,
+      "81": 8
     },
     "f": {
-      "0": 0,
-      "1": 0,
-      "2": 0,
-      "3": 3,
-      "4": 0,
-      "5": 0,
-      "6": 1,
-      "7": 1,
-      "8": 2,
-      "9": 1,
-      "10": 3
+      "0": 12,
+      "1": 11,
+      "2": 12,
+      "3": 33,
+      "4": 22,
+      "5": 24,
+      "6": 8,
+      "7": 12,
+      "8": 36,
+      "9": 12,
+      "10": 36
     },
     "b": {
       "0": [
-        1,
-        2
+        11,
+        22
       ],
       "1": [
-        0,
-        0
+        11,
+        11
       ],
       "2": [
-        0,
-        0
+        11,
+        11
       ],
       "3": [
-        0,
-        0
+        12,
+        12
       ],
       "4": [
-        0,
-        0
+        12,
+        12
       ],
       "5": [
-        0,
-        0
+        11,
+        1
       ],
       "6": [
-        1,
-        1
+        12,
+        12
       ],
       "7": [
-        1,
-        2
+        12,
+        24
       ],
       "8": [
-        2,
-        1
+        24,
+        12
       ],
       "9": [
-        2,
-        0
+        22,
+        2
       ]
     },
     "inputSourceMap": {
@@ -8645,13 +8645,13 @@
       ],
       "sourcesContent": [
         "import { Component, inject } from '@angular/core';\r\nimport { Observable } from 'rxjs';\r\nimport { SessionInformation } from '../../../../core/models/sessionInformation.interface';\r\nimport { SessionService } from '../../../../core/service/session.service';\r\nimport { Session } from '../../../../core/models/session.interface';\r\nimport { SessionApiService } from '../../../../core/service/session-api.service';\r\nimport { MaterialModule } from \"../../../../shared/material.module\";\r\nimport { CommonModule } from \"@angular/common\";\r\nimport { RouterModule } from \"@angular/router\";\r\n\r\n@Component({\r\n  selector: 'app-list',\r\n  imports: [CommonModule, MaterialModule, RouterModule],\r\n  templateUrl: './list.component.html',\r\n  styleUrls: ['./list.component.scss']\r\n})\r\nexport class ListComponent {\r\n  private sessionApiService = inject(SessionApiService);\r\n  private sessionService = inject(SessionService);\r\n\r\n  public sessions$: Observable<Session[]> = this.sessionApiService.all();\r\n\r\n  get user(): SessionInformation | undefined {\r\n    return this.sessionService.sessionInformation;\r\n  }\r\n}\r\n",
-        "<div class=\"list\">\r\n  <mat-card>\r\n    <mat-card-header fxLayout=\"row\" fxLayoutAlign=\"space-between center\" class=\"space-between\">\r\n      <mat-card-title class=\"m0\">Rentals available</mat-card-title>\r\n      @if (user!.admin) {\r\n        <button mat-raised-button color=\"primary\" routerLink=\"create\">\r\n          <mat-icon>add</mat-icon>\r\n          <span class=\"ml1\">Create</span>\r\n        </button>\r\n      }\r\n    </mat-card-header>\r\n    <div class=\"items mt2\" fxLayout=\"row wrap\" fxLayout.lt-md=\"column\">\r\n      @for (session of (sessions$ | async); track session.id) {\r\n        <mat-card class=\"item\" fxFlex>\r\n          <mat-card-header>\r\n            <mat-card-title>{{ session.name }}</mat-card-title>\r\n            <mat-card-subtitle>\r\n              Session on {{ session.date | date: 'longDate'}}\r\n            </mat-card-subtitle>\r\n          </mat-card-header>\r\n          <div mat-card-image fxLayoutAlign=\"center center\">\r\n            <img class=\"picture\" src=\"../../../../../assets/sessions.png\" alt=\"Yoga session\">\r\n          </div>\r\n          <mat-card-content>\r\n            <p>\r\n              {{ session.description }}\r\n            </p>\r\n          </mat-card-content>\r\n          <mat-card-actions>\r\n            <button mat-raised-button color=\"primary\" [routerLink]=\"['detail',session.id]\">\r\n              <mat-icon>search</mat-icon>\r\n              <span class=\"ml1\">Detail</span>\r\n            </button>\r\n            @if (user!.admin) {\r\n              <button mat-raised-button color=\"primary\"\r\n                [routerLink]=\"['update',session.id]\">\r\n                <mat-icon>edit</mat-icon>\r\n                <span class=\"ml1\">Edit</span>\r\n              </button>\r\n            }\r\n          </mat-card-actions>\r\n        </mat-card>\r\n      }\r\n    </div>\r\n  </mat-card>\r\n</div>\r\n"
+        "<div class=\"list\">\r\n  <mat-card>\r\n    <mat-card-header fxLayout=\"row\" fxLayoutAlign=\"space-between center\" class=\"space-between\">\r\n      <mat-card-title class=\"m0\">Rentals available</mat-card-title>\r\n      @if (user!.admin) {\r\n        <button mat-raised-button color=\"primary\" routerLink=\"create\">\r\n          <mat-icon>add</mat-icon>\r\n          <span data-cy=\"create\" class=\"ml1\">Create</span>\r\n        </button>\r\n      }\r\n    </mat-card-header>\r\n    <div class=\"items mt2\" fxLayout=\"row wrap\" fxLayout.lt-md=\"column\">\r\n      @for (session of (sessions$ | async); track session.id) {\r\n        <mat-card class=\"item\" fxFlex>\r\n          <mat-card-header>\r\n            <mat-card-title>{{ session.name }}</mat-card-title>\r\n            <mat-card-subtitle>\r\n              Session on {{ session.date | date: 'longDate'}}\r\n            </mat-card-subtitle>\r\n          </mat-card-header>\r\n          <div mat-card-image fxLayoutAlign=\"center center\">\r\n            <img class=\"picture\" src=\"../../../../../assets/sessions.png\" alt=\"Yoga session\">\r\n          </div>\r\n          <mat-card-content>\r\n            <p>\r\n              {{ session.description }}\r\n            </p>\r\n          </mat-card-content>\r\n          <mat-card-actions>\r\n            <button mat-raised-button color=\"primary\" [routerLink]=\"['detail',session.id]\">\r\n              <mat-icon>search</mat-icon>\r\n              <span data-cy=\"detail\" class=\"ml1\">Detail</span>\r\n            </button>\r\n            @if (user!.admin) {\r\n              <button mat-raised-button color=\"primary\"\r\n                [routerLink]=\"['update',session.id]\">\r\n                <mat-icon>edit</mat-icon>\r\n                <span data-cy=\"edit\" class=\"ml1\">Edit</span>\r\n              </button>\r\n            }\r\n          </mat-card-actions>\r\n        </mat-card>\r\n      }\r\n    </div>\r\n  </mat-card>\r\n</div>\r\n"
       ],
-      "mappings": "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",
+      "mappings": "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",
       "ignoreList": []
     },
     "_coverageSchema": "1a1c01bbd47fc00a2c39e90264f33305004495a9",
-    "hash": "dc1695abbe1f430047afb817f12515a6788f9672"
+    "hash": "89a2f3d81e7825cfb3d050c58615a4fb6eb1c6b2"
   },
   "C:\\Users\\bouch\\Documents\\OpenClassroom\\projet_3_test\\Testez-et-am-liorez-une-application-full-stack\\front\\src\\app\\core\\service\\teacher.service.ts": {
     "path": "C:\\Users\\bouch\\Documents\\OpenClassroom\\projet_3_test\\Testez-et-am-liorez-une-application-full-stack\\front\\src\\app\\core\\service\\teacher.service.ts",
@@ -8908,27 +8908,27 @@
       }
     },
     "s": {
-      "0": 1,
-      "1": 0,
-      "2": 0,
-      "3": 0,
-      "4": 0,
-      "5": 1,
-      "6": 0,
-      "7": 1,
-      "8": 1
+      "0": 8,
+      "1": 5,
+      "2": 5,
+      "3": 4,
+      "4": 1,
+      "5": 8,
+      "6": 5,
+      "7": 8,
+      "8": 8
     },
     "f": {
-      "0": 1,
-      "1": 0,
-      "2": 0,
-      "3": 0,
-      "4": 0
+      "0": 8,
+      "1": 5,
+      "2": 4,
+      "3": 1,
+      "4": 5
     },
     "b": {
       "0": [
-        0,
-        0
+        5,
+        5
       ]
     },
     "inputSourceMap": {
@@ -9382,7 +9382,7 @@
         },
         "end": {
           "line": 71,
-          "column": 201
+          "column": 202
         }
       },
       "42": {
@@ -11861,19 +11861,19 @@
       }
     },
     "s": {
-      "0": 0,
-      "1": 0,
-      "2": 0,
-      "3": 0,
-      "4": 0,
-      "5": 0,
-      "6": 0,
-      "7": 0,
-      "8": 0,
-      "9": 0,
-      "10": 0,
-      "11": 0,
-      "12": 0,
+      "0": 4,
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1,
+      "6": 1,
+      "7": 1,
+      "8": 1,
+      "9": 1,
+      "10": 1,
+      "11": 1,
+      "12": 1,
       "13": 0,
       "14": 0,
       "15": 0,
@@ -11908,161 +11908,161 @@
       "44": 0,
       "45": 0,
       "46": 0,
-      "47": 0,
-      "48": 0,
-      "49": 0,
-      "50": 0,
-      "51": 0,
-      "52": 0,
-      "53": 0,
-      "54": 0,
-      "55": 0,
-      "56": 0,
-      "57": 0,
-      "58": 0,
-      "59": 0,
-      "60": 0,
-      "61": 0,
-      "62": 0,
+      "47": 3,
+      "48": 1,
+      "49": 1,
+      "50": 1,
+      "51": 1,
+      "52": 1,
+      "53": 1,
+      "54": 1,
+      "55": 3,
+      "56": 2,
+      "57": 2,
+      "58": 2,
+      "59": 4,
+      "60": 1,
+      "61": 1,
+      "62": 1,
       "63": 0,
       "64": 0,
       "65": 0,
-      "66": 0,
-      "67": 0,
-      "68": 0,
-      "69": 0,
-      "70": 0,
-      "71": 0,
-      "72": 0,
-      "73": 0,
-      "74": 0,
-      "75": 0,
-      "76": 0,
-      "77": 0,
-      "78": 0,
-      "79": 0,
-      "80": 0,
-      "81": 0,
-      "82": 0,
-      "83": 0,
-      "84": 0,
-      "85": 0,
-      "86": 0,
-      "87": 0,
-      "88": 0,
-      "89": 0,
-      "90": 0,
-      "91": 0,
-      "92": 0,
-      "93": 0,
-      "94": 0,
-      "95": 0,
-      "96": 0,
-      "97": 0,
-      "98": 0,
-      "99": 0,
-      "100": 0,
-      "101": 0,
-      "102": 0,
-      "103": 0,
-      "104": 0,
-      "105": 0,
-      "106": 0,
-      "107": 0,
-      "108": 0,
-      "109": 0,
-      "110": 0,
-      "111": 0,
-      "112": 0,
-      "113": 0,
-      "114": 0,
-      "115": 0,
-      "116": 0,
-      "117": 0,
-      "118": 0,
-      "119": 0,
-      "120": 0,
-      "121": 0,
-      "122": 0,
-      "123": 0,
-      "124": 0,
-      "125": 0,
-      "126": 0,
-      "127": 0,
-      "128": 0,
-      "129": 1,
-      "130": 0,
-      "131": 0,
-      "132": 0,
-      "133": 0,
-      "134": 0,
-      "135": 0,
-      "136": 0,
-      "137": 0,
-      "138": 0,
-      "139": 0,
-      "140": 0,
-      "141": 0,
-      "142": 0,
-      "143": 0,
+      "66": 1,
+      "67": 1,
+      "68": 1,
+      "69": 1,
+      "70": 1,
+      "71": 1,
+      "72": 1,
+      "73": 1,
+      "74": 1,
+      "75": 1,
+      "76": 1,
+      "77": 1,
+      "78": 1,
+      "79": 1,
+      "80": 1,
+      "81": 1,
+      "82": 1,
+      "83": 1,
+      "84": 1,
+      "85": 1,
+      "86": 1,
+      "87": 1,
+      "88": 1,
+      "89": 1,
+      "90": 1,
+      "91": 1,
+      "92": 1,
+      "93": 1,
+      "94": 1,
+      "95": 1,
+      "96": 1,
+      "97": 1,
+      "98": 1,
+      "99": 1,
+      "100": 1,
+      "101": 1,
+      "102": 1,
+      "103": 1,
+      "104": 1,
+      "105": 1,
+      "106": 1,
+      "107": 1,
+      "108": 1,
+      "109": 1,
+      "110": 1,
+      "111": 4,
+      "112": 3,
+      "113": 3,
+      "114": 3,
+      "115": 3,
+      "116": 3,
+      "117": 3,
+      "118": 3,
+      "119": 3,
+      "120": 3,
+      "121": 3,
+      "122": 3,
+      "123": 3,
+      "124": 3,
+      "125": 3,
+      "126": 3,
+      "127": 3,
+      "128": 3,
+      "129": 8,
+      "130": 1,
+      "131": 1,
+      "132": 1,
+      "133": 1,
+      "134": 1,
+      "135": 1,
+      "136": 1,
+      "137": 1,
+      "138": 1,
+      "139": 1,
+      "140": 1,
+      "141": 1,
+      "142": 1,
+      "143": 1,
       "144": 0,
-      "145": 0,
-      "146": 0,
-      "147": 0,
+      "145": 1,
+      "146": 1,
+      "147": 1,
       "148": 0,
       "149": 0,
       "150": 0,
       "151": 0,
-      "152": 0,
-      "153": 0,
-      "154": 0,
-      "155": 0,
-      "156": 0,
-      "157": 0,
-      "158": 1,
-      "159": 0,
-      "160": 1,
-      "161": 0,
-      "162": 0,
-      "163": 0,
-      "164": 0,
-      "165": 0,
-      "166": 0,
-      "167": 0,
-      "168": 1
+      "152": 1,
+      "153": 1,
+      "154": 1,
+      "155": 2,
+      "156": 1,
+      "157": 1,
+      "158": 8,
+      "159": 1,
+      "160": 8,
+      "161": 5,
+      "162": 1,
+      "163": 1,
+      "164": 1,
+      "165": 5,
+      "166": 4,
+      "167": 4,
+      "168": 8
     },
     "f": {
-      "0": 0,
-      "1": 0,
+      "0": 4,
+      "1": 1,
       "2": 0,
       "3": 0,
       "4": 0,
       "5": 0,
       "6": 0,
-      "7": 0,
-      "8": 0,
+      "7": 3,
+      "8": 4,
       "9": 0,
-      "10": 1,
-      "11": 0,
-      "12": 0,
+      "10": 8,
+      "11": 1,
+      "12": 1,
       "13": 0,
-      "14": 0,
-      "15": 0,
+      "14": 1,
+      "15": 1,
       "16": 0,
       "17": 0,
       "18": 0,
       "19": 0,
-      "20": 0,
-      "21": 0,
-      "22": 0,
-      "23": 0,
-      "24": 0,
-      "25": 0
+      "20": 1,
+      "21": 1,
+      "22": 2,
+      "23": 1,
+      "24": 1,
+      "25": 5
     },
     "b": {
       "0": [
-        0,
-        0
+        1,
+        3
       ],
       "1": [
         0,
@@ -12085,44 +12085,44 @@
         0
       ],
       "6": [
-        0,
-        0
+        1,
+        2
       ],
       "7": [
-        0,
-        0
+        2,
+        1
       ],
       "8": [
-        0,
-        0
+        1,
+        3
       ],
       "9": [
-        0,
-        0
+        3,
+        1
       ],
       "10": [
-        0,
+        3,
         0
       ],
       "11": [
-        0,
-        0
+        2,
+        1
       ],
       "12": [
-        0,
-        0
+        1,
+        1
       ],
       "13": [
-        0,
-        0
+        1,
+        4
       ],
       "14": [
-        0,
-        0
+        4,
+        1
       ],
       "15": [
-        0,
-        0
+        3,
+        1
       ]
     },
     "inputSourceMap": {
@@ -12253,13 +12253,13 @@
       ],
       "sourcesContent": [
         "import { Component, DestroyRef, inject, OnInit } from \"@angular/core\";\r\nimport { FormBuilder } from \"@angular/forms\";\r\nimport { MatSnackBar } from \"@angular/material/snack-bar\";\r\nimport { ActivatedRoute, Router } from \"@angular/router\";\r\nimport { Teacher } from \"../../../../core/models/teacher.interface\";\r\nimport { SessionService } from \"../../../../core/service/session.service\";\r\nimport { TeacherService } from \"../../../../core/service/teacher.service\";\r\nimport { Session } from \"../../../../core/models/session.interface\";\r\nimport { SessionApiService } from \"../../../../core/service/session-api.service\";\r\nimport { MaterialModule } from \"../../../../shared/material.module\";\r\nimport { CommonModule } from \"@angular/common\";\r\nimport { takeUntilDestroyed } from \"@angular/core/rxjs-interop\";\r\nimport { switchMap } from \"rxjs\";\r\n\r\n@Component({\r\n  selector: \"app-detail\",\r\n  imports: [CommonModule, MaterialModule],\r\n  templateUrl: \"./detail.component.html\",\r\n  styleUrls: [\"./detail.component.scss\"],\r\n})\r\nexport class DetailComponent implements OnInit {\r\n  public session: Session | undefined;\r\n  public teacher: Teacher | undefined;\r\n  public isParticipate = false;\r\n  public isAdmin = false;\r\n  public sessionId: string;\r\n  public userId: string;\r\n\r\n  private destroyRef = inject(DestroyRef);\r\n  private route = inject(ActivatedRoute);\r\n  private fb = inject(FormBuilder);\r\n  private sessionService = inject(SessionService);\r\n  private sessionApiService = inject(SessionApiService);\r\n  private teacherService = inject(TeacherService);\r\n  private matSnackBar = inject(MatSnackBar);\r\n  private router = inject(Router);\r\n\r\n  constructor() {\r\n    this.sessionId = this.route.snapshot.paramMap.get(\"id\")!;\r\n    this.isAdmin = this.sessionService.sessionInformation!.admin;\r\n    this.userId = this.sessionService.sessionInformation!.id.toString();\r\n  }\r\n\r\n  ngOnInit(): void {\r\n    this.fetchSession();\r\n  }\r\n\r\n  public back(): void {\r\n    window.history.back();\r\n  }\r\n\r\n  public delete(): void {\r\n    this.sessionApiService\r\n      .delete(this.sessionId)\r\n      .pipe(takeUntilDestroyed(this.destroyRef))\r\n      .subscribe(() => {\r\n        this.matSnackBar.open(\"Session deleted !\", \"Close\", { duration: 3000 });\r\n        this.router.navigate([\"sessions\"]);\r\n      });\r\n  }\r\n\r\n  public participate(): void {\r\n    this.sessionApiService.participate(this.sessionId, this.userId).pipe(\r\n      takeUntilDestroyed(this.destroyRef),\r\n    ).subscribe(() => this.fetchSession());\r\n  }\r\n\r\n  public unParticipate(): void {\r\n    this.sessionApiService.unParticipate(this.sessionId, this.userId).pipe(\r\n      takeUntilDestroyed(this.destroyRef),\r\n    ).subscribe(() => this.fetchSession());\r\n  }\r\n\r\n  private fetchSession(): void {\r\n    this.sessionApiService\r\n      .detail(this.sessionId)\r\n      .pipe(\r\n        switchMap((session: Session) => {\r\n          this.session = session;\r\n          this.isParticipate = session.users.some(\r\n            (u) => u === this.sessionService.sessionInformation!.id,\r\n          );\r\n          return this.teacherService.detail(session.teacher_id.toString());\r\n        }),\r\n        takeUntilDestroyed(this.destroyRef),\r\n      )\r\n      .subscribe((teacher: Teacher) => {\r\n        this.teacher = teacher;\r\n      });\r\n  }\r\n}\r\n",
-        "<div class=\"m3\">\r\n  @if (session) {\r\n    <mat-card>\r\n      <mat-card-title>\r\n        <div fxLayout=\"row\" fxLayoutAlign=\"space-between center\">\r\n          <div fxLayout=\"row\" fxLayoutAlign=\"start center\">\r\n            <button mat-icon-button (click)=\"back()\">\r\n              <mat-icon>arrow_back</mat-icon>\r\n            </button>\r\n            <h1>{{session.name | titlecase}}</h1>\r\n          </div>\r\n          <div>\r\n            @if (isAdmin) {\r\n              <button mat-raised-button color=\"warn\" (click)=\"delete()\">\r\n                <mat-icon>delete</mat-icon>\r\n                <span class=\"ml1\">Delete</span>\r\n              </button>\r\n            }\r\n            @else {\r\n              <div>\r\n                @if (!isParticipate) {\r\n                  <button mat-raised-button color=\"primary\" (click)=\"participate()\">\r\n                    <mat-icon>person_add</mat-icon>\r\n                    <span class=\"ml1\">Participate</span>\r\n                  </button>\r\n                }\r\n                @else {\r\n                  <button mat-raised-button color=\"warn\" (click)=\"unParticipate()\">\r\n                    <mat-icon>person_remove</mat-icon>\r\n                    <span class=\"ml1\">Do not participate</span>\r\n                  </button>\r\n                }\r\n              </div>\r\n            }\r\n          </div>\r\n        </div>\r\n      </mat-card-title>\r\n      @if (teacher) {\r\n        <mat-card-subtitle>\r\n          <div fxLayoutAlign=\"start center\" class=\"ml3\">\r\n            <mat-icon>\r\n              people\r\n            </mat-icon>\r\n            <span class=\"ml1\">{{ teacher.firstName }} {{ teacher.lastName | uppercase }}</span>\r\n          </div>\r\n        </mat-card-subtitle>\r\n      }\r\n      <div mat-card-image fxLayoutAlign=\"center center\">\r\n        <img class=\"picture\" src=\"../../../../../assets/sessions.png\" alt=\"Yoga session\">\r\n      </div>\r\n      <mat-card-content>\r\n        <div class=\"my2\" fxLayout=\"row\" fxLayoutAlign=\"space-between center\">\r\n          <div fxLayoutAlign=\"start center\">\r\n            <mat-icon>\r\n              group\r\n            </mat-icon>\r\n            <span class=\"ml1\">{{ session.users.length }} attendees</span>\r\n          </div>\r\n          <div fxLayoutAlign=\"start center\">\r\n            <mat-icon>\r\n              calendar_month\r\n            </mat-icon>\r\n            <span class=\"ml1\">{{ session.date | date: 'longDate'}}</span>\r\n          </div>\r\n        </div>\r\n        <div class=\"description\">\r\n          <p>Description:</p>\r\n          {{ session.description }}\r\n          <br>\r\n          </div>\r\n          <div class=\"date\" class=\"my2\" fxLayout=\"row\" fxLayoutAlign=\"space-between center\">\r\n            <div class=\"created\"><i>Create at: </i> {{ session.createdAt| date: 'longDate'}}</div>\r\n            <div class=\"updated\"><i>Last update: </i> {{ session.updatedAt| date: 'longDate'}}</div>\r\n          </div>\r\n        </mat-card-content>\r\n      </mat-card>\r\n    }\r\n  </div>\r\n"
+        "<div class=\"m3\">\r\n  @if (session) {\r\n    <mat-card>\r\n      <mat-card-title>\r\n        <div fxLayout=\"row\" fxLayoutAlign=\"space-between center\">\r\n          <div fxLayout=\"row\" fxLayoutAlign=\"start center\">\r\n            <button mat-icon-button (click)=\"back()\">\r\n              <mat-icon>arrow_back</mat-icon>\r\n            </button>\r\n            <h1>{{session.name | titlecase}}</h1>\r\n          </div>\r\n          <div>\r\n            @if (isAdmin) {\r\n              <button data-cy=\"delete\" mat-raised-button color=\"warn\" (click)=\"delete()\">\r\n                <mat-icon>delete</mat-icon>\r\n                <span class=\"ml1\">Delete</span>\r\n              </button>\r\n            }\r\n            @else {\r\n              <div>\r\n                @if (!isParticipate) {\r\n                  <button mat-raised-button color=\"primary\" (click)=\"participate()\">\r\n                    <mat-icon>person_add</mat-icon>\r\n                    <span class=\"ml1\">Participate</span>\r\n                  </button>\r\n                }\r\n                @else {\r\n                  <button mat-raised-button color=\"warn\" (click)=\"unParticipate()\">\r\n                    <mat-icon>person_remove</mat-icon>\r\n                    <span class=\"ml1\">Do not participate</span>\r\n                  </button>\r\n                }\r\n              </div>\r\n            }\r\n          </div>\r\n        </div>\r\n      </mat-card-title>\r\n      @if (teacher) {\r\n        <mat-card-subtitle>\r\n          <div fxLayoutAlign=\"start center\" class=\"ml3\">\r\n            <mat-icon>\r\n              people\r\n            </mat-icon>\r\n            <span class=\"ml1\">{{ teacher.firstName }} {{ teacher.lastName | uppercase }}</span>\r\n          </div>\r\n        </mat-card-subtitle>\r\n      }\r\n      <div mat-card-image fxLayoutAlign=\"center center\">\r\n        <img class=\"picture\" src=\"../../../../../assets/sessions.png\" alt=\"Yoga session\">\r\n      </div>\r\n      <mat-card-content>\r\n        <div class=\"my2\" fxLayout=\"row\" fxLayoutAlign=\"space-between center\">\r\n          <div fxLayoutAlign=\"start center\">\r\n            <mat-icon>\r\n              group\r\n            </mat-icon>\r\n            <span class=\"ml1\">{{ session.users.length }} attendees</span>\r\n          </div>\r\n          <div fxLayoutAlign=\"start center\">\r\n            <mat-icon>\r\n              calendar_month\r\n            </mat-icon>\r\n            <span class=\"ml1\">{{ session.date | date: 'longDate'}}</span>\r\n          </div>\r\n        </div>\r\n        <div class=\"description\">\r\n          <p>Description:</p>\r\n          {{ session.description }}\r\n          <br>\r\n          </div>\r\n          <div class=\"date\" class=\"my2\" fxLayout=\"row\" fxLayoutAlign=\"space-between center\">\r\n            <div class=\"created\"><i>Create at: </i> {{ session.createdAt| date: 'longDate'}}</div>\r\n            <div class=\"updated\"><i>Last update: </i> {{ session.updatedAt| date: 'longDate'}}</div>\r\n          </div>\r\n        </mat-card-content>\r\n      </mat-card>\r\n    }\r\n  </div>\r\n"
       ],
-      "mappings": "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",
+      "mappings": "AAAA,SAAoBA,UAAU,EAAEC,MAAM,QAAgB,eAAe;AACrE,SAASC,WAAW,QAAQ,gBAAgB;AAC5C,SAASC,WAAW,QAAQ,6BAA6B;AACzD,SAASC,cAAc,EAAEC,MAAM,QAAQ,iBAAiB;AAExD,SAASC,cAAc,QAAQ,0CAA0C;AACzE,SAASC,cAAc,QAAQ,0CAA0C;AAEzE,SAASC,iBAAiB,QAAQ,8CAA8C;AAChF,SAASC,cAAc,QAAQ,oCAAoC;AACnE,SAASC,YAAY,QAAQ,iBAAiB;AAC9C,SAASC,kBAAkB,QAAQ,4BAA4B;AAC/D,SAASC,SAAS,QAAQ,MAAM;;;;;;;;;ICClBC,EAAA,CAAAC,cAAA,iBAA2E;IAAnBD,EAAA,CAAAE,UAAA,mBAAAC,8EAAA;MAAAH,EAAA,CAAAI,aAAA,CAAAC,GAAA;MAAA,MAAAC,MAAA,GAAAN,EAAA,CAAAO,aAAA;MAAA,OAAAP,EAAA,CAAAQ,WAAA,CAASF,MAAA,CAAAG,MAAA,EAAQ;IAAA,EAAC;IACxET,EAAA,CAAAC,cAAA,eAAU;IAAAD,EAAA,CAAAU,MAAA,aAAM;IAAAV,EAAA,CAAAW,YAAA,EAAW;IAC3BX,EAAA,CAAAC,cAAA,cAAkB;IAAAD,EAAA,CAAAU,MAAA,aAAM;IAC1BV,EAD0B,CAAAW,YAAA,EAAO,EACxB;;;;;;IAKLX,EAAA,CAAAC,cAAA,iBAAkE;IAAxBD,EAAA,CAAAE,UAAA,mBAAAU,4FAAA;MAAAZ,EAAA,CAAAI,aAAA,CAAAS,GAAA;MAAA,MAAAP,MAAA,GAAAN,EAAA,CAAAO,aAAA;MAAA,OAAAP,EAAA,CAAAQ,WAAA,CAASF,MAAA,CAAAQ,WAAA,EAAa;IAAA,EAAC;IAC/Dd,EAAA,CAAAC,cAAA,eAAU;IAAAD,EAAA,CAAAU,MAAA,iBAAU;IAAAV,EAAA,CAAAW,YAAA,EAAW;IAC/BX,EAAA,CAAAC,cAAA,cAAkB;IAAAD,EAAA,CAAAU,MAAA,kBAAW;IAC/BV,EAD+B,CAAAW,YAAA,EAAO,EAC7B;;;;;;IAGTX,EAAA,CAAAC,cAAA,iBAAiE;IAA1BD,EAAA,CAAAE,UAAA,mBAAAa,4FAAA;MAAAf,EAAA,CAAAI,aAAA,CAAAY,GAAA;MAAA,MAAAV,MAAA,GAAAN,EAAA,CAAAO,aAAA;MAAA,OAAAP,EAAA,CAAAQ,WAAA,CAASF,MAAA,CAAAW,aAAA,EAAe;IAAA,EAAC;IAC9DjB,EAAA,CAAAC,cAAA,eAAU;IAAAD,EAAA,CAAAU,MAAA,oBAAa;IAAAV,EAAA,CAAAW,YAAA,EAAW;IAClCX,EAAA,CAAAC,cAAA,cAAkB;IAAAD,EAAA,CAAAU,MAAA,yBAAkB;IACtCV,EADsC,CAAAW,YAAA,EAAO,EACpC;;;;;IAXbX,EAAA,CAAAC,cAAA,UAAK;IAOHD,EANA,CAAAkB,UAAA,IAAAC,mEAAA,qBAAsB,IAAAC,mEAAA,qBAMf;IAMTpB,EAAA,CAAAW,YAAA,EAAM;;;;IAZJX,EAAA,CAAAqB,SAAA,EAWC;IAXDrB,EAAA,CAAAsB,aAAA,EAAAhB,MAAA,CAAAiB,aAAA,SAWC;;;;;IASLvB,EAFJ,CAAAC,cAAA,wBAAmB,cAC6B,eAClC;IACRD,EAAA,CAAAU,MAAA,eACF;IAAAV,EAAA,CAAAW,YAAA,EAAW;IACXX,EAAA,CAAAC,cAAA,cAAkB;IAAAD,EAAA,CAAAU,MAAA,GAA0D;;IAEhFV,EAFgF,CAAAW,YAAA,EAAO,EAC/E,EACY;;;;IAFEX,EAAA,CAAAqB,SAAA,GAA0D;IAA1DrB,EAAA,CAAAwB,kBAAA,KAAAlB,MAAA,CAAAmB,OAAA,CAAAC,SAAA,OAAA1B,EAAA,CAAA2B,WAAA,OAAArB,MAAA,CAAAmB,OAAA,CAAAG,QAAA,MAA0D;;;;;;IArC5E5B,EAJR,CAAAC,cAAA,eAAU,qBACQ,aAC2C,aACN,gBACN;IAAjBD,EAAA,CAAAE,UAAA,mBAAA2B,+DAAA;MAAA7B,EAAA,CAAAI,aAAA,CAAA0B,GAAA;MAAA,MAAAxB,MAAA,GAAAN,EAAA,CAAAO,aAAA;MAAA,OAAAP,EAAA,CAAAQ,WAAA,CAASF,MAAA,CAAAyB,IAAA,EAAM;IAAA,EAAC;IACtC/B,EAAA,CAAAC,cAAA,eAAU;IAAAD,EAAA,CAAAU,MAAA,iBAAU;IACtBV,EADsB,CAAAW,YAAA,EAAW,EACxB;IACTX,EAAA,CAAAC,cAAA,SAAI;IAAAD,EAAA,CAAAU,MAAA,GAA4B;;IAClCV,EADkC,CAAAW,YAAA,EAAK,EACjC;IACNX,EAAA,CAAAC,cAAA,WAAK;IAOHD,EANA,CAAAkB,UAAA,KAAAc,qDAAA,oBAAe,KAAAC,qDAAA,cAMR;IAkBbjC,EAFI,CAAAW,YAAA,EAAM,EACF,EACS;IACjBX,EAAA,CAAAkB,UAAA,KAAAgB,qDAAA,4BAAe;IAUflC,EAAA,CAAAC,cAAA,cAAkD;IAChDD,EAAA,CAAAmC,SAAA,cAAiF;IACnFnC,EAAA,CAAAW,YAAA,EAAM;IAIAX,EAHN,CAAAC,cAAA,wBAAkB,cACqD,cACjC,gBACtB;IACRD,EAAA,CAAAU,MAAA,eACF;IAAAV,EAAA,CAAAW,YAAA,EAAW;IACXX,EAAA,CAAAC,cAAA,eAAkB;IAAAD,EAAA,CAAAU,MAAA,IAAoC;IACxDV,EADwD,CAAAW,YAAA,EAAO,EACzD;IAEJX,EADF,CAAAC,cAAA,cAAkC,gBACtB;IACRD,EAAA,CAAAU,MAAA,wBACF;IAAAV,EAAA,CAAAW,YAAA,EAAW;IACXX,EAAA,CAAAC,cAAA,eAAkB;IAAAD,EAAA,CAAAU,MAAA,IAAoC;;IAE1DV,EAF0D,CAAAW,YAAA,EAAO,EACzD,EACF;IAEJX,EADF,CAAAC,cAAA,eAAyB,SACpB;IAAAD,EAAA,CAAAU,MAAA,oBAAY;IAAAV,EAAA,CAAAW,YAAA,EAAI;IACnBX,EAAA,CAAAU,MAAA,IACA;IAAAV,EAAA,CAAAmC,SAAA,UAAI;IACJnC,EAAA,CAAAW,YAAA,EAAM;IAEiBX,EADvB,CAAAC,cAAA,cAAkF,eAC3D,SAAG;IAAAD,EAAA,CAAAU,MAAA,mBAAW;IAAAV,EAAA,CAAAW,YAAA,EAAI;IAACX,EAAA,CAAAU,MAAA,IAAwC;;IAAAV,EAAA,CAAAW,YAAA,EAAM;IACjEX,EAArB,CAAAC,cAAA,eAAqB,SAAG;IAAAD,EAAA,CAAAU,MAAA,qBAAa;IAAAV,EAAA,CAAAW,YAAA,EAAI;IAACX,EAAA,CAAAU,MAAA,IAAwC;;IAGxFV,EAHwF,CAAAW,YAAA,EAAM,EACpF,EACW,EACV;;;;IAlEDX,EAAA,CAAAqB,SAAA,GAA4B;IAA5BrB,EAAA,CAAAoC,iBAAA,CAAApC,EAAA,CAAA2B,WAAA,OAAArB,MAAA,CAAA+B,OAAA,CAAAC,IAAA,EAA4B;IAGhCtC,EAAA,CAAAqB,SAAA,GAqBC;IArBDrB,EAAA,CAAAsB,aAAA,CAAAhB,MAAA,CAAAiC,OAAA,WAqBC;IAIPvC,EAAA,CAAAqB,SAAA,GASC;IATDrB,EAAA,CAAAsB,aAAA,CAAAhB,MAAA,CAAAmB,OAAA,WASC;IAUuBzB,EAAA,CAAAqB,SAAA,GAAoC;IAApCrB,EAAA,CAAAwC,kBAAA,KAAAlC,MAAA,CAAA+B,OAAA,CAAAI,KAAA,CAAAC,MAAA,eAAoC;IAMpC1C,EAAA,CAAAqB,SAAA,GAAoC;IAApCrB,EAAA,CAAAoC,iBAAA,CAAApC,EAAA,CAAA2C,WAAA,SAAArC,MAAA,CAAA+B,OAAA,CAAAO,IAAA,cAAoC;IAKxD5C,EAAA,CAAAqB,SAAA,GACA;IADArB,EAAA,CAAAwC,kBAAA,MAAAlC,MAAA,CAAA+B,OAAA,CAAAQ,WAAA,MACA;IAG0C7C,EAAA,CAAAqB,SAAA,GAAwC;IAAxCrB,EAAA,CAAAwC,kBAAA,MAAAxC,EAAA,CAAA2C,WAAA,SAAArC,MAAA,CAAA+B,OAAA,CAAAS,SAAA,kBAAwC;IACtC9C,EAAA,CAAAqB,SAAA,GAAwC;IAAxCrB,EAAA,CAAAwC,kBAAA,MAAAxC,EAAA,CAAA2C,WAAA,SAAArC,MAAA,CAAA+B,OAAA,CAAAU,SAAA,kBAAwC;;;ADpD9F,WAAaC,eAAe;EAAtB,MAAOA,eAAe;IAiB1BC,YAAA;MAdO,KAAA1B,aAAa,GAAG,KAAK;MACrB,KAAAgB,OAAO,GAAG,KAAK;MAId,KAAAW,UAAU,GAAG9D,MAAM,CAACD,UAAU,CAAC;MAC/B,KAAAgE,KAAK,GAAG/D,MAAM,CAACG,cAAc,CAAC;MAC9B,KAAA6D,EAAE,GAAGhE,MAAM,CAACC,WAAW,CAAC;MACxB,KAAAgE,cAAc,GAAGjE,MAAM,CAACK,cAAc,CAAC;MACvC,KAAA6D,iBAAiB,GAAGlE,MAAM,CAACO,iBAAiB,CAAC;MAC7C,KAAA4D,cAAc,GAAGnE,MAAM,CAACM,cAAc,CAAC;MACvC,KAAA8D,WAAW,GAAGpE,MAAM,CAACE,WAAW,CAAC;MACjC,KAAAmE,MAAM,GAAGrE,MAAM,CAACI,MAAM,CAAC;MAG7B,IAAI,CAACkE,SAAS,GAAG,IAAI,CAACP,KAAK,CAACQ,QAAQ,CAACC,QAAQ,CAACC,GAAG,CAAC,IAAI,CAAE;MACxD,IAAI,CAACtB,OAAO,GAAG,IAAI,CAACc,cAAc,CAACS,kBAAmB,CAACC,KAAK;MAC5D,IAAI,CAACC,MAAM,GAAG,IAAI,CAACX,cAAc,CAACS,kBAAmB,CAACG,EAAE,CAACC,QAAQ,EAAE;IACrE;IAEAC,QAAQA,CAAA;MACN,IAAI,CAACC,YAAY,EAAE;IACrB;IAEOrC,IAAIA,CAAA;MACTsC,MAAM,CAACC,OAAO,CAACvC,IAAI,EAAE;IACvB;IAEOtB,MAAMA,CAAA;MACX,IAAI,CAAC6C,iBAAiB,CACnB7C,MAAM,CAAC,IAAI,CAACiD,SAAS,CAAC,CACtBa,IAAI,CAACzE,kBAAkB,CAAC,IAAI,CAACoD,UAAU,CAAC,CAAC,CACzCsB,SAAS,CAAC,MAAK;QACd,IAAI,CAAChB,WAAW,CAACiB,IAAI,CAAC,mBAAmB,EAAE,OAAO,EAAE;UAAEC,QAAQ,EAAE;QAAI,CAAE,CAAC;QACvE,IAAI,CAACjB,MAAM,CAACkB,QAAQ,CAAC,CAAC,UAAU,CAAC,CAAC;MACpC,CAAC,CAAC;IACN;IAEO7D,WAAWA,CAAA;MAChB,IAAI,CAACwC,iBAAiB,CAACxC,WAAW,CAAC,IAAI,CAAC4C,SAAS,EAAE,IAAI,CAACM,MAAM,CAAC,CAACO,IAAI,CAClEzE,kBAAkB,CAAC,IAAI,CAACoD,UAAU,CAAC,CACpC,CAACsB,SAAS,CAAC,MAAM,IAAI,CAACJ,YAAY,EAAE,CAAC;IACxC;IAEOnD,aAAaA,CAAA;MAClB,IAAI,CAACqC,iBAAiB,CAACrC,aAAa,CAAC,IAAI,CAACyC,SAAS,EAAE,IAAI,CAACM,MAAM,CAAC,CAACO,IAAI,CACpEzE,kBAAkB,CAAC,IAAI,CAACoD,UAAU,CAAC,CACpC,CAACsB,SAAS,CAAC,MAAM,IAAI,CAACJ,YAAY,EAAE,CAAC;IACxC;IAEQA,YAAYA,CAAA;MAClB,IAAI,CAACd,iBAAiB,CACnBsB,MAAM,CAAC,IAAI,CAAClB,SAAS,CAAC,CACtBa,IAAI,CACHxE,SAAS,CAAEsC,OAAgB,IAAI;QAC7B,IAAI,CAACA,OAAO,GAAGA,OAAO;QACtB,IAAI,CAACd,aAAa,GAAGc,OAAO,CAACI,KAAK,CAACoC,IAAI,CACpCC,CAAC,IAAKA,CAAC,KAAK,IAAI,CAACzB,cAAc,CAACS,kBAAmB,CAACG,EAAE,CACxD;QACD,OAAO,IAAI,CAACV,cAAc,CAACqB,MAAM,CAACvC,OAAO,CAAC0C,UAAU,CAACb,QAAQ,EAAE,CAAC;MAClE,CAAC,CAAC,EACFpE,kBAAkB,CAAC,IAAI,CAACoD,UAAU,CAAC,CACpC,CACAsB,SAAS,CAAE/C,OAAgB,IAAI;QAC9B,IAAI,CAACA,OAAO,GAAGA,OAAO;MACxB,CAAC,CAAC;IACN;;;yCArEWuB,eAAe;MAAA;IAAA;;;cAAfA,eAAe;QAAAgC,SAAA;QAAAC,KAAA;QAAAC,IAAA;QAAAC,MAAA;QAAAC,QAAA,WAAAC,yBAAAC,EAAA,EAAAC,GAAA;UAAA,IAAAD,EAAA;YCpB5BtF,EAAA,CAAAC,cAAA,aAAgB;YACdD,EAAA,CAAAkB,UAAA,IAAAsE,sCAAA,qBAAe;YA4EfxF,EAAA,CAAAW,YAAA,EAAM;;;YA5ENX,EAAA,CAAAqB,SAAA,EA2EG;YA3EHrB,EAAA,CAAAsB,aAAA,CAAAiE,GAAA,CAAAlD,OAAA,UA2EG;;;uBD5DOxC,YAAY,EAAA4F,EAAA,CAAAC,aAAA,EAAAD,EAAA,CAAAE,aAAA,EAAAF,EAAA,CAAAG,QAAA,EAAEhG,cAAc,EAAAiG,EAAA,CAAAC,SAAA,EAAAD,EAAA,CAAAE,aAAA,EAAAC,EAAA,CAAAC,OAAA,EAAAD,EAAA,CAAAE,cAAA,EAAAF,EAAA,CAAAG,YAAA,EAAAH,EAAA,CAAAI,eAAA,EAAAJ,EAAA,CAAAK,YAAA,EAAAC,EAAA,CAAAC,OAAA;QAAAC,MAAA;MAAA;IAAA;;SAI3BxD,eAAe;AAAA",
       "ignoreList": []
     },
     "_coverageSchema": "1a1c01bbd47fc00a2c39e90264f33305004495a9",
-    "hash": "8a40a3925918a124c54f4405359f341708bdaf27"
+    "hash": "ebbc6a7e3496e8cf014a21fe5772fa39c49570e4"
   },
   "C:\\Users\\bouch\\Documents\\OpenClassroom\\projet_3_test\\Testez-et-am-liorez-une-application-full-stack\\front\\src\\app\\pages\\sessions\\components\\form\\form.component.ts": {
     "path": "C:\\Users\\bouch\\Documents\\OpenClassroom\\projet_3_test\\Testez-et-am-liorez-une-application-full-stack\\front\\src\\app\\pages\\sessions\\components\\form\\form.component.ts",
@@ -14376,203 +14376,203 @@
       }
     },
     "s": {
-      "0": 1,
-      "1": 0,
-      "2": 0,
-      "3": 0,
-      "4": 0,
-      "5": 0,
-      "6": 0,
-      "7": 0,
-      "8": 0,
-      "9": 0,
-      "10": 0,
-      "11": 0,
-      "12": 0,
-      "13": 0,
-      "14": 0,
-      "15": 0,
-      "16": 0,
-      "17": 0,
-      "18": 0,
-      "19": 0,
-      "20": 0,
-      "21": 0,
-      "22": 0,
-      "23": 0,
-      "24": 0,
-      "25": 0,
-      "26": 0,
-      "27": 0,
-      "28": 0,
-      "29": 0,
-      "30": 0,
-      "31": 0,
-      "32": 0,
-      "33": 0,
-      "34": 0,
-      "35": 0,
-      "36": 0,
-      "37": 0,
-      "38": 0,
-      "39": 0,
-      "40": 0,
-      "41": 0,
-      "42": 0,
-      "43": 0,
-      "44": 0,
-      "45": 0,
-      "46": 0,
-      "47": 0,
-      "48": 0,
-      "49": 0,
-      "50": 0,
-      "51": 0,
-      "52": 0,
-      "53": 0,
-      "54": 0,
-      "55": 0,
-      "56": 0,
-      "57": 0,
-      "58": 0,
-      "59": 1,
-      "60": 0,
-      "61": 0,
-      "62": 0,
-      "63": 0,
-      "64": 0,
-      "65": 0,
-      "66": 0,
-      "67": 0,
-      "68": 0,
-      "69": 0,
-      "70": 0,
+      "0": 8,
+      "1": 8,
+      "2": 112,
+      "3": 2,
+      "4": 2,
+      "5": 2,
+      "6": 56,
+      "7": 2,
+      "8": 2,
+      "9": 2,
+      "10": 316,
+      "11": 8,
+      "12": 8,
+      "13": 8,
+      "14": 316,
+      "15": 308,
+      "16": 308,
+      "17": 308,
+      "18": 308,
+      "19": 166,
+      "20": 4,
+      "21": 4,
+      "22": 4,
+      "23": 4,
+      "24": 4,
+      "25": 4,
+      "26": 4,
+      "27": 4,
+      "28": 4,
+      "29": 4,
+      "30": 4,
+      "31": 4,
+      "32": 4,
+      "33": 4,
+      "34": 4,
+      "35": 4,
+      "36": 4,
+      "37": 4,
+      "38": 4,
+      "39": 4,
+      "40": 4,
+      "41": 4,
+      "42": 4,
+      "43": 4,
+      "44": 4,
+      "45": 4,
+      "46": 4,
+      "47": 4,
+      "48": 4,
+      "49": 4,
+      "50": 4,
+      "51": 166,
+      "52": 162,
+      "53": 162,
+      "54": 162,
+      "55": 162,
+      "56": 162,
+      "57": 162,
+      "58": 162,
+      "59": 8,
+      "60": 4,
+      "61": 4,
+      "62": 4,
+      "63": 4,
+      "64": 4,
+      "65": 4,
+      "66": 4,
+      "67": 4,
+      "68": 4,
+      "69": 4,
+      "70": 4,
       "71": 0,
-      "72": 0,
-      "73": 0,
-      "74": 0,
-      "75": 0,
-      "76": 0,
-      "77": 0,
-      "78": 0,
-      "79": 0,
-      "80": 0,
-      "81": 0,
-      "82": 0,
-      "83": 0,
-      "84": 0,
-      "85": 0,
-      "86": 0,
-      "87": 0,
-      "88": 1,
-      "89": 0,
-      "90": 1,
-      "91": 0,
-      "92": 0,
-      "93": 0,
-      "94": 0,
-      "95": 0,
-      "96": 0,
-      "97": 0,
-      "98": 0,
-      "99": 0,
-      "100": 0,
-      "101": 0,
-      "102": 0,
-      "103": 0,
-      "104": 1
+      "72": 4,
+      "73": 4,
+      "74": 2,
+      "75": 2,
+      "76": 2,
+      "77": 2,
+      "78": 2,
+      "79": 4,
+      "80": 4,
+      "81": 2,
+      "82": 2,
+      "83": 2,
+      "84": 2,
+      "85": 4,
+      "86": 4,
+      "87": 4,
+      "88": 8,
+      "89": 4,
+      "90": 8,
+      "91": 168,
+      "92": 4,
+      "93": 4,
+      "94": 4,
+      "95": 4,
+      "96": 4,
+      "97": 4,
+      "98": 4,
+      "99": 168,
+      "100": 164,
+      "101": 164,
+      "102": 164,
+      "103": 164,
+      "104": 8
     },
     "f": {
-      "0": 0,
-      "1": 0,
-      "2": 0,
-      "3": 0,
-      "4": 0,
-      "5": 0,
-      "6": 1,
-      "7": 0,
-      "8": 0,
-      "9": 0,
-      "10": 0,
-      "11": 0,
-      "12": 0,
-      "13": 0,
-      "14": 0,
-      "15": 0,
-      "16": 0
+      "0": 8,
+      "1": 112,
+      "2": 56,
+      "3": 316,
+      "4": 166,
+      "5": 4,
+      "6": 8,
+      "7": 4,
+      "8": 4,
+      "9": 2,
+      "10": 4,
+      "11": 2,
+      "12": 2,
+      "13": 4,
+      "14": 4,
+      "15": 4,
+      "16": 168
     },
     "b": {
       "0": [
-        0,
-        0
+        2,
+        110
       ],
       "1": [
-        0,
-        0
+        2,
+        54
       ],
       "2": [
-        0,
-        0
+        8,
+        308
       ],
       "3": [
-        0,
-        0
+        308,
+        8
       ],
       "4": [
-        0,
-        0
+        4,
+        162
       ],
       "5": [
-        0,
-        0
+        162,
+        4
       ],
       "6": [
         0,
-        0
+        4
       ],
       "7": [
-        0,
-        0
+        2,
+        2
       ],
       "8": [
-        0,
-        0
+        2,
+        2
       ],
       "9": [
-        0,
-        0
+        2,
+        2
       ],
       "10": [
-        0,
-        0
+        2,
+        2
       ],
       "11": [
-        0,
-        0
+        2,
+        2
       ],
       "12": [
-        0,
-        0
+        2,
+        2
       ],
       "13": [
-        0,
-        0
+        4,
+        4
       ],
       "14": [
-        0,
-        0
+        4,
+        164
       ],
       "15": [
-        0,
-        0
+        164,
+        4
       ],
       "16": [
-        0,
-        0
+        110,
+        54
       ],
       "17": [
-        0,
-        0
+        162,
+        2
       ]
     },
     "inputSourceMap": {
@@ -14711,14 +14711,14 @@
         "C:\\Users\\bouch\\Documents\\OpenClassroom\\projet_3_test\\Testez-et-am-liorez-une-application-full-stack\\front\\src\\app\\pages\\sessions\\components\\form\\form.component.html"
       ],
       "sourcesContent": [
-        "import { Component, DestroyRef, inject, OnInit } from \"@angular/core\";\r\nimport { FormBuilder, FormGroup, Validators } from \"@angular/forms\";\r\nimport { MatSnackBar } from \"@angular/material/snack-bar\";\r\nimport { ActivatedRoute, Router, RouterModule } from \"@angular/router\";\r\nimport { SessionService } from \"../../../../core/service/session.service\";\r\nimport { TeacherService } from \"../../../../core/service/teacher.service\";\r\nimport { Session } from \"../../../../core/models/session.interface\";\r\nimport { SessionApiService } from \"../../../../core/service/session-api.service\";\r\nimport { MaterialModule } from \"../../../../shared/material.module\";\r\nimport { CommonModule } from \"@angular/common\";\r\nimport { takeUntilDestroyed } from \"@angular/core/rxjs-interop\";\r\n\r\n@Component({\r\n  selector: \"app-form\",\r\n  imports: [CommonModule, MaterialModule, RouterModule],\r\n  templateUrl: \"./form.component.html\",\r\n  styleUrls: [\"./form.component.scss\"],\r\n})\r\nexport class FormComponent implements OnInit {\r\n  private destroyRef = inject(DestroyRef);\r\n  private route = inject(ActivatedRoute);\r\n  private fb = inject(FormBuilder);\r\n  private matSnackBar = inject(MatSnackBar);\r\n  private sessionApiService = inject(SessionApiService);\r\n  private sessionService = inject(SessionService);\r\n  private teacherService = inject(TeacherService);\r\n  private router = inject(Router);\r\n\r\n  public onUpdate: boolean = false;\r\n  public sessionForm: FormGroup | undefined;\r\n  public teachers$ = this.teacherService.all();\r\n  private id: string | undefined;\r\n\r\n  ngOnInit(): void {\r\n    if (!this.sessionService.sessionInformation!.admin) {\r\n      this.router.navigate([\"/sessions\"]);\r\n    }\r\n    const url = this.router.url;\r\n    if (url.includes(\"update\")) {\r\n      this.onUpdate = true;\r\n      this.id = this.route.snapshot.paramMap.get(\"id\")!;\r\n      this.sessionApiService\r\n        .detail(this.id)\r\n        .pipe(takeUntilDestroyed(this.destroyRef))\r\n        .subscribe((session: Session) => this.initForm(session));\r\n    } else {\r\n      this.initForm();\r\n    }\r\n  }\r\n\r\n  public submit(): void {\r\n    const session = this.sessionForm?.value as Session;\r\n\r\n    if (!this.onUpdate) {\r\n      this.sessionApiService\r\n        .create(session)\r\n        .pipe(takeUntilDestroyed(this.destroyRef))\r\n        .subscribe(() => this.exitPage(\"Session created !\"));\r\n    } else {\r\n      this.sessionApiService\r\n        .update(this.id!, session)\r\n        .pipe(takeUntilDestroyed(this.destroyRef))\r\n        .subscribe(() => this.exitPage(\"Session updated !\"));\r\n    }\r\n  }\r\n\r\n  private initForm(session?: Session): void {\r\n    this.sessionForm = this.fb.group({\r\n      name: [\r\n        session ? session.name : \"\",\r\n        [Validators.required],\r\n      ],\r\n      date: [\r\n        session ? new Date(session.date).toISOString().split(\"T\")[0] : \"\",\r\n        [Validators.required],\r\n      ],\r\n      teacher_id: [\r\n        session ? session.teacher_id : \"\",\r\n        [Validators.required],\r\n      ],\r\n      description: [\r\n        session ? session.description : \"\",\r\n        [\r\n          Validators.required,\r\n          Validators.max(2000),\r\n        ],\r\n      ],\r\n    });\r\n  }\r\n\r\n  private exitPage(message: string): void {\r\n    this.matSnackBar.open(message, \"Close\", { duration: 3000 });\r\n    this.router.navigate([\"sessions\"]);\r\n  }\r\n}\r\n",
-        "<div class=\"create m3\">\r\n  <mat-card>\r\n    <mat-card-title>\r\n      <div fxLayout=\"row\" fxLayoutAlign=\"start center\">\r\n        <button mat-icon-button routerLink=\"/sessions\">\r\n          <mat-icon>arrow_back</mat-icon>\r\n        </button>\r\n        @if (!onUpdate) {\r\n          <h1>Create session</h1>\r\n        }\r\n        @else {\r\n          <h1>Update session</h1>\r\n        }\r\n      </div>\r\n    </mat-card-title>\r\n    @if (sessionForm) {\r\n      <mat-card-content>\r\n        <form class=\"mt2\" fxLayout=\"column\" [formGroup]=\"sessionForm\" (ngSubmit)=\"submit()\" class=\"column\">\r\n          <mat-form-field appearance=\"outline\" class=\"\" fxFlex>\r\n            <mat-label>Name</mat-label>\r\n            <input matInput formControlName=\"name\">\r\n          </mat-form-field>\r\n          <mat-form-field appearance=\"outline\" fxFlex>\r\n            <mat-label>Date</mat-label>\r\n            <input matInput type=\"date\" formControlName=\"date\">\r\n          </mat-form-field>\r\n          <mat-form-field appearance=\"outline\" class=\"column\">\r\n            <mat-label>Teacher</mat-label>\r\n            <mat-select ngDefaultControl formControlName=\"teacher_id\">\r\n              @for (teacher of teachers$ | async; track teacher.id) {\r\n                <mat-option [value]=\"teacher.id\">\r\n                  {{teacher.firstName}} {{teacher.lastName}}\r\n                </mat-option>\r\n              }\r\n            </mat-select>\r\n          </mat-form-field>\r\n          <mat-form-field appearance=\"outline\" fxFlex>\r\n            <mat-label>Description</mat-label>\r\n            <textarea matInput rows=\"8\" formControlName=\"description\"></textarea>\r\n          </mat-form-field>\r\n          <div fxLayout=\"row\" fxLayoutAlign=\"center center\">\r\n            <button mat-raised-button color=\"primary\" type=\"submit\" [disabled]=\"sessionForm.invalid\">\r\n              Save\r\n            </button>\r\n          </div>\r\n        </form>\r\n      </mat-card-content>\r\n    }\r\n  </mat-card>\r\n</div>\r\n"
+        "import { Component, DestroyRef, inject, OnInit } from \"@angular/core\";\r\nimport { FormBuilder, FormGroup, Validators } from \"@angular/forms\";\r\nimport { MatSnackBar } from \"@angular/material/snack-bar\";\r\nimport { ActivatedRoute, Router, RouterModule } from \"@angular/router\";\r\nimport { SessionService } from \"../../../../core/service/session.service\";\r\nimport { TeacherService } from \"../../../../core/service/teacher.service\";\r\nimport { Session } from \"../../../../core/models/session.interface\";\r\nimport { SessionApiService } from \"../../../../core/service/session-api.service\";\r\nimport { MaterialModule } from \"../../../../shared/material.module\";\r\nimport { CommonModule } from \"@angular/common\";\r\nimport { takeUntilDestroyed } from \"@angular/core/rxjs-interop\";\r\n\r\n@Component({\r\n  selector: \"app-form\",\r\n  imports: [CommonModule, MaterialModule, RouterModule],\r\n  templateUrl: \"./form.component.html\",\r\n  styleUrls: [\"./form.component.scss\"],\r\n})\r\nexport class FormComponent implements OnInit {\r\n  private destroyRef = inject(DestroyRef);\r\n  private route = inject(ActivatedRoute);\r\n  private fb = inject(FormBuilder);\r\n  private matSnackBar = inject(MatSnackBar);\r\n  private sessionApiService = inject(SessionApiService);\r\n  private sessionService = inject(SessionService);\r\n  private teacherService = inject(TeacherService);\r\n  private router = inject(Router);\r\n\r\n  public onUpdate: boolean = false;\r\n  public sessionForm: FormGroup | undefined;\r\n  public teachers$ = this.teacherService.all();\r\n  private id: string | undefined;\r\n\r\n  ngOnInit(): void {\r\n    if (!this.sessionService.sessionInformation!.admin) {\r\n      this.router.navigate([\"/sessions\"]);\r\n    }\r\n    const url = this.router.url;\r\n    if (url.includes(\"update\")) {\r\n      this.onUpdate = true;\r\n      this.id = this.route.snapshot.paramMap.get(\"id\")!;\r\n      this.sessionApiService\r\n        .detail(this.id)\r\n        .pipe(takeUntilDestroyed(this.destroyRef))\r\n        .subscribe((session: Session) => this.initForm(session));\r\n    } else {\r\n      this.initForm();\r\n    }\r\n  }\r\n\r\n  public submit(): void {\r\n    const session = this.sessionForm?.value as Session;\r\n    if (!this.onUpdate) {\r\n      this.sessionApiService\r\n        .create(session)\r\n        .pipe(takeUntilDestroyed(this.destroyRef))\r\n        .subscribe(() => this.exitPage(\"Session created !\"));\r\n    } else {\r\n      this.sessionApiService\r\n        .update(this.id!, session)\r\n        .pipe(takeUntilDestroyed(this.destroyRef))\r\n        .subscribe(() => this.exitPage(\"Session updated !\"));\r\n    }\r\n  }\r\n\r\n  private initForm(session?: Session): void {\r\n    this.sessionForm = this.fb.group({\r\n      name: [\r\n        session ? session.name : \"\",\r\n        [Validators.required],\r\n      ],\r\n      date: [\r\n        session ? new Date(session.date).toISOString().split(\"T\")[0] : \"\",\r\n        [Validators.required],\r\n      ],\r\n      teacher_id: [\r\n        session ? session.teacher_id : \"\",\r\n        [Validators.required],\r\n      ],\r\n      description: [\r\n        session ? session.description : \"\",\r\n        [\r\n          Validators.required,\r\n          Validators.max(2000),\r\n        ],\r\n      ],\r\n    });\r\n  }\r\n\r\n  private exitPage(message: string): void {\r\n    this.matSnackBar.open(message, \"Close\", { duration: 3000 });\r\n    this.router.navigate([\"sessions\"]);\r\n  }\r\n}\r\n",
+        "<div class=\"create m3\">\r\n  <mat-card>\r\n    <mat-card-title>\r\n      <div fxLayout=\"row\" fxLayoutAlign=\"start center\">\r\n        <button mat-icon-button routerLink=\"/sessions\">\r\n          <mat-icon>arrow_back</mat-icon>\r\n        </button>\r\n        @if (!onUpdate) {\r\n          <h1>Create session</h1>\r\n        }\r\n        @else {\r\n          <h1>Update session</h1>\r\n        }\r\n      </div>\r\n    </mat-card-title>\r\n    @if (sessionForm) {\r\n      <mat-card-content>\r\n        <form class=\"mt2\" fxLayout=\"column\" [formGroup]=\"sessionForm\" (ngSubmit)=\"submit()\" class=\"column\">\r\n          <mat-form-field appearance=\"outline\" class=\"\" fxFlex>\r\n            <mat-label>Name</mat-label>\r\n            <input matInput formControlName=\"name\">\r\n          </mat-form-field>\r\n          <mat-form-field appearance=\"outline\" fxFlex>\r\n            <mat-label>Date</mat-label>\r\n            <input matInput type=\"date\" formControlName=\"date\">\r\n          </mat-form-field>\r\n          <mat-form-field data-cy=\"dropdown-teachers\" appearance=\"outline\" class=\"column\">\r\n            <mat-label>Teacher</mat-label>\r\n            <mat-select ngDefaultControl formControlName=\"teacher_id\">\r\n              @for (teacher of teachers$ | async; track teacher.id) {\r\n                <mat-option data-cy=\"teacher\" data-testid=\"option\" [value]=\"teacher.id\">\r\n                  {{teacher.firstName}} {{teacher.lastName}}\r\n                </mat-option>\r\n              }\r\n            </mat-select>\r\n          </mat-form-field>\r\n          <mat-form-field appearance=\"outline\" fxFlex>\r\n            <mat-label>Description</mat-label>\r\n            <textarea matInput rows=\"8\" formControlName=\"description\"></textarea>\r\n          </mat-form-field>\r\n          <div fxLayout=\"row\" fxLayoutAlign=\"center center\">\r\n            <button mat-raised-button color=\"primary\" type=\"submit\" [disabled]=\"sessionForm.invalid\">\r\n              Save\r\n            </button>\r\n          </div>\r\n        </form>\r\n      </mat-card-content>\r\n    }\r\n  </mat-card>\r\n</div>\r\n"
       ],
-      "mappings": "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",
+      "mappings": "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",
       "ignoreList": []
     },
     "_coverageSchema": "1a1c01bbd47fc00a2c39e90264f33305004495a9",
-    "hash": "cf72c6b3b5d8bfcb041d7d42d4b03e13992ee691"
+    "hash": "14f5727faf1f7a7f6703f45aa9cdd60249063b29"
   },
   "C:\\Users\\bouch\\Documents\\OpenClassroom\\projet_3_test\\Testez-et-am-liorez-une-application-full-stack\\front\\src\\app\\app.routes.ts": {
     "path": "C:\\Users\\bouch\\Documents\\OpenClassroom\\projet_3_test\\Testez-et-am-liorez-une-application-full-stack\\front\\src\\app\\app.routes.ts",
@@ -14737,7 +14737,7 @@
     "fnMap": {},
     "branchMap": {},
     "s": {
-      "0": 1
+      "0": 8
     },
     "f": {},
     "b": {},
@@ -14884,18 +14884,18 @@
       }
     },
     "s": {
-      "0": 2,
-      "1": 2,
-      "2": 1,
-      "3": 2
+      "0": 36,
+      "1": 36,
+      "2": 28,
+      "3": 36
     },
     "f": {
-      "0": 2
+      "0": 36
     },
     "b": {
       "0": [
-        1,
-        1
+        28,
+        8
       ]
     },
     "inputSourceMap": {
@@ -14943,7 +14943,7 @@
     "fnMap": {},
     "branchMap": {},
     "s": {
-      "0": 1
+      "0": 8
     },
     "f": {},
     "b": {},
@@ -15927,92 +15927,92 @@
       }
     },
     "s": {
-      "0": 3,
-      "1": 1,
-      "2": 1,
-      "3": 1,
-      "4": 1,
-      "5": 1,
-      "6": 1,
-      "7": 1,
-      "8": 1,
-      "9": 1,
+      "0": 204,
+      "1": 7,
+      "2": 7,
+      "3": 7,
+      "4": 7,
+      "5": 7,
+      "6": 7,
+      "7": 7,
+      "8": 7,
+      "9": 7,
       "10": 0,
       "11": 0,
       "12": 0,
       "13": 0,
       "14": 0,
       "15": 0,
-      "16": 1,
-      "17": 1,
-      "18": 31,
-      "19": 1,
-      "20": 1,
-      "21": 1,
-      "22": 1,
-      "23": 1,
-      "24": 1,
-      "25": 1,
-      "26": 1,
-      "27": 1,
-      "28": 32,
+      "16": 7,
+      "17": 7,
+      "18": 261,
+      "19": 9,
+      "20": 9,
+      "21": 9,
+      "22": 9,
+      "23": 9,
+      "24": 9,
+      "25": 8,
+      "26": 8,
+      "27": 8,
+      "28": 449,
       "29": 0,
       "30": 0,
-      "31": 1,
-      "32": 1,
-      "33": 1,
-      "34": 33,
-      "35": 1,
-      "36": 1,
-      "37": 1,
-      "38": 1,
-      "39": 1,
-      "40": 1,
-      "41": 1,
-      "42": 1,
-      "43": 1,
-      "44": 1,
-      "45": 33,
-      "46": 32,
-      "47": 32,
-      "48": 1
+      "31": 8,
+      "32": 8,
+      "33": 8,
+      "34": 457,
+      "35": 8,
+      "36": 8,
+      "37": 8,
+      "38": 8,
+      "39": 8,
+      "40": 8,
+      "41": 8,
+      "42": 8,
+      "43": 8,
+      "44": 8,
+      "45": 457,
+      "46": 449,
+      "47": 449,
+      "48": 8
     },
     "f": {
-      "0": 3,
+      "0": 204,
       "1": 0,
       "2": 0,
-      "3": 31,
-      "4": 1,
-      "5": 1,
-      "6": 32,
+      "3": 261,
+      "4": 8,
+      "5": 8,
+      "6": 449,
       "7": 0,
-      "8": 1,
-      "9": 33
+      "8": 8,
+      "9": 457
     },
     "b": {
       "0": [
-        1,
-        2
+        7,
+        197
       ],
       "1": [
-        1,
-        30
+        9,
+        252
       ],
       "2": [
-        1,
-        1
+        8,
+        8
       ],
       "3": [
-        1,
-        32
+        8,
+        449
       ],
       "4": [
-        32,
-        1
+        449,
+        8
       ],
       "5": [
-        2,
-        30
+        197,
+        252
       ]
     },
     "inputSourceMap": {
@@ -16075,13 +16075,13 @@
       ],
       "sourcesContent": [
         "import { Component, inject } from '@angular/core';\r\nimport {Router, RouterModule, RouterOutlet} from '@angular/router';\r\nimport { Observable } from 'rxjs';\r\nimport { AuthService } from './core/service/auth.service';\r\nimport { SessionService } from './core/service/session.service';\r\nimport {CommonModule} from \"@angular/common\";\r\nimport {MaterialModule} from \"./shared/material.module\";\r\n\r\n@Component({\r\n  selector: 'app-root',\r\n  imports: [CommonModule, MaterialModule, RouterOutlet, RouterModule],\r\n  templateUrl: './app.component.html',\r\n  styleUrls: ['./app.component.scss']\r\n})\r\nexport class AppComponent {\r\n  private router = inject(Router);\r\n  private sessionService = inject(SessionService);\r\n\r\n  public $isLogged(): Observable<boolean> {\r\n    return this.sessionService.$isLogged();\r\n  }\r\n\r\n  public logout(): void {\r\n    this.sessionService.logOut();\r\n    this.router.navigate([''])\r\n  }\r\n}\r\n",
-        "<div class=\"app\">\r\n  <mat-toolbar class=\"space-between\" color=\"primary\" fxLayout=\"row\" fxLayoutAlign=\"space-between center\">\r\n    <span>Yoga app</span>\r\n    @if ($isLogged() | async) {\r\n      <div>\r\n        <span routerLink=\"sessions\" class=\"link\">Sessions</span>\r\n        <span routerLink=\"me\" class=\"link\">Account</span>\r\n        <span tabindex=\"0\" (keydown.enter)=\"logout()\" (click)=\"logout()\" class=\"link\">Logout</span>\r\n      </div>\r\n    } @else {\r\n      <div>\r\n        <a  routerLink=\"/login\" routerLinkActive=\"active\" class=\"link white-text\">Login</a>\r\n        <a routerLink=\"/register\" routerLinkActive=\"active\" class=\"link white-text\">Register</a>\r\n      </div>\r\n    }\r\n  </mat-toolbar>\r\n  <div>\r\n    <router-outlet></router-outlet>\r\n  </div>\r\n</div>\r\n"
+        "<div class=\"app\">\r\n  <mat-toolbar class=\"space-between\" color=\"primary\" fxLayout=\"row\" fxLayoutAlign=\"space-between center\">\r\n    <span>Yoga app</span>\r\n    @if ($isLogged() | async) {\r\n      <div>\r\n        <span routerLink=\"sessions\" class=\"link\">Sessions</span>\r\n        <span data-cy=\"me\" routerLink=\"me\" class=\"link\">Account</span>\r\n        <span tabindex=\"0\" (keydown.enter)=\"logout()\" (click)=\"logout()\" class=\"link\">Logout</span>\r\n      </div>\r\n    } @else {\r\n      <div>\r\n        <a  routerLink=\"/login\" routerLinkActive=\"active\" class=\"link white-text\">Login</a>\r\n        <a routerLink=\"/register\" routerLinkActive=\"active\" class=\"link white-text\">Register</a>\r\n      </div>\r\n    }\r\n  </mat-toolbar>\r\n  <div>\r\n    <router-outlet></router-outlet>\r\n  </div>\r\n</div>\r\n"
       ],
-      "mappings": "AAAA,SAAoBA,MAAM,QAAQ,eAAe;AACjD,SAAQC,MAAM,EAAEC,YAAY,EAAEC,YAAY,QAAO,iBAAiB;AAGlE,SAASC,cAAc,QAAQ,gCAAgC;AAC/D,SAAQC,YAAY,QAAO,iBAAiB;AAC5C,SAAQC,cAAc,QAAO,0BAA0B;;;;;;;;ICD/CC,EADF,CAAAC,cAAA,UAAK,cACsC;IAAAD,EAAA,CAAAE,MAAA,eAAQ;IAAAF,EAAA,CAAAG,YAAA,EAAO;IACxDH,EAAA,CAAAC,cAAA,cAAmC;IAAAD,EAAA,CAAAE,MAAA,cAAO;IAAAF,EAAA,CAAAG,YAAA,EAAO;IACjDH,EAAA,CAAAC,cAAA,cAA8E;IAAhCD,EAA3B,CAAAI,UAAA,2BAAAC,kEAAA;MAAAL,EAAA,CAAAM,aAAA,CAAAC,GAAA;MAAA,MAAAC,MAAA,GAAAR,EAAA,CAAAS,aAAA;MAAA,OAAAT,EAAA,CAAAU,WAAA,CAAiBF,MAAA,CAAAG,MAAA,EAAQ;IAAA,EAAC,mBAAAC,0DAAA;MAAAZ,EAAA,CAAAM,aAAA,CAAAC,GAAA;MAAA,MAAAC,MAAA,GAAAR,EAAA,CAAAS,aAAA;MAAA,OAAAT,EAAA,CAAAU,WAAA,CAAUF,MAAA,CAAAG,MAAA,EAAQ;IAAA,EAAC;IAAcX,EAAA,CAAAE,MAAA,aAAM;IACtFF,EADsF,CAAAG,YAAA,EAAO,EACvF;;;;;IAGJH,EADF,CAAAC,cAAA,UAAK,WACuE;IAAAD,EAAA,CAAAE,MAAA,YAAK;IAAAF,EAAA,CAAAG,YAAA,EAAI;IACnFH,EAAA,CAAAC,cAAA,WAA4E;IAAAD,EAAA,CAAAE,MAAA,eAAQ;IACtFF,EADsF,CAAAG,YAAA,EAAI,EACpF;;;ADCZ,WAAaU,YAAY;EAAnB,MAAOA,YAAY;IANzBC,YAAA;MAOU,KAAAC,MAAM,GAAGtB,MAAM,CAACC,MAAM,CAAC;MACvB,KAAAsB,cAAc,GAAGvB,MAAM,CAACI,cAAc,CAAC;;IAExCoB,SAASA,CAAA;MACd,OAAO,IAAI,CAACD,cAAc,CAACC,SAAS,EAAE;IACxC;IAEON,MAAMA,CAAA;MACX,IAAI,CAACK,cAAc,CAACE,MAAM,EAAE;MAC5B,IAAI,CAACH,MAAM,CAACI,QAAQ,CAAC,CAAC,EAAE,CAAC,CAAC;IAC5B;;;yCAXWN,YAAY;MAAA;IAAA;;;cAAZA,YAAY;QAAAO,SAAA;QAAAC,KAAA;QAAAC,IAAA;QAAAC,MAAA;QAAAC,QAAA,WAAAC,sBAAAC,EAAA,EAAAC,GAAA;UAAA,IAAAD,EAAA;YCZrB1B,EAFJ,CAAAC,cAAA,aAAiB,qBACwF,WAC/F;YAAAD,EAAA,CAAAE,MAAA,eAAQ;YAAAF,EAAA,CAAAG,YAAA,EAAO;YACrBH,EAAA,CAAA4B,UAAA,IAAAC,mCAAA,cAA2B;;YAMzB7B,EAAA,CAAA4B,UAAA,IAAAE,mCAAA,cAAO;YAMX9B,EAAA,CAAAG,YAAA,EAAc;YACdH,EAAA,CAAAC,cAAA,UAAK;YACHD,EAAA,CAAA+B,SAAA,oBAA+B;YAEnC/B,EADE,CAAAG,YAAA,EAAM,EACF;;;YAhBFH,EAAA,CAAAgC,SAAA,GAWC;YAXDhC,EAAA,CAAAiC,aAAA,CAAAjC,EAAA,CAAAkC,WAAA,OAAAP,GAAA,CAAAV,SAAA,YAWC;;;uBDJOnB,YAAY,EAAAqC,EAAA,CAAAC,SAAA,EAAErC,cAAc,EAAAsC,EAAA,CAAAC,UAAA,EAAE1C,YAAY,EAAED,YAAY,EAAA4C,EAAA,CAAAC,UAAA,EAAAD,EAAA,CAAAE,gBAAA;QAAAC,MAAA;MAAA;IAAA;;SAIvD7B,YAAY;AAAA",
+      "mappings": "AAAA,SAAoBA,MAAM,QAAQ,eAAe;AACjD,SAAQC,MAAM,EAAEC,YAAY,EAAEC,YAAY,QAAO,iBAAiB;AAGlE,SAASC,cAAc,QAAQ,gCAAgC;AAC/D,SAAQC,YAAY,QAAO,iBAAiB;AAC5C,SAAQC,cAAc,QAAO,0BAA0B;;;;;;;;ICD/CC,EADF,CAAAC,cAAA,UAAK,cACsC;IAAAD,EAAA,CAAAE,MAAA,eAAQ;IAAAF,EAAA,CAAAG,YAAA,EAAO;IACxDH,EAAA,CAAAC,cAAA,cAAgD;IAAAD,EAAA,CAAAE,MAAA,cAAO;IAAAF,EAAA,CAAAG,YAAA,EAAO;IAC9DH,EAAA,CAAAC,cAAA,cAA8E;IAAhCD,EAA3B,CAAAI,UAAA,2BAAAC,kEAAA;MAAAL,EAAA,CAAAM,aAAA,CAAAC,GAAA;MAAA,MAAAC,MAAA,GAAAR,EAAA,CAAAS,aAAA;MAAA,OAAAT,EAAA,CAAAU,WAAA,CAAiBF,MAAA,CAAAG,MAAA,EAAQ;IAAA,EAAC,mBAAAC,0DAAA;MAAAZ,EAAA,CAAAM,aAAA,CAAAC,GAAA;MAAA,MAAAC,MAAA,GAAAR,EAAA,CAAAS,aAAA;MAAA,OAAAT,EAAA,CAAAU,WAAA,CAAUF,MAAA,CAAAG,MAAA,EAAQ;IAAA,EAAC;IAAcX,EAAA,CAAAE,MAAA,aAAM;IACtFF,EADsF,CAAAG,YAAA,EAAO,EACvF;;;;;IAGJH,EADF,CAAAC,cAAA,UAAK,WACuE;IAAAD,EAAA,CAAAE,MAAA,YAAK;IAAAF,EAAA,CAAAG,YAAA,EAAI;IACnFH,EAAA,CAAAC,cAAA,WAA4E;IAAAD,EAAA,CAAAE,MAAA,eAAQ;IACtFF,EADsF,CAAAG,YAAA,EAAI,EACpF;;;ADCZ,WAAaU,YAAY;EAAnB,MAAOA,YAAY;IANzBC,YAAA;MAOU,KAAAC,MAAM,GAAGtB,MAAM,CAACC,MAAM,CAAC;MACvB,KAAAsB,cAAc,GAAGvB,MAAM,CAACI,cAAc,CAAC;;IAExCoB,SAASA,CAAA;MACd,OAAO,IAAI,CAACD,cAAc,CAACC,SAAS,EAAE;IACxC;IAEON,MAAMA,CAAA;MACX,IAAI,CAACK,cAAc,CAACE,MAAM,EAAE;MAC5B,IAAI,CAACH,MAAM,CAACI,QAAQ,CAAC,CAAC,EAAE,CAAC,CAAC;IAC5B;;;yCAXWN,YAAY;MAAA;IAAA;;;cAAZA,YAAY;QAAAO,SAAA;QAAAC,KAAA;QAAAC,IAAA;QAAAC,MAAA;QAAAC,QAAA,WAAAC,sBAAAC,EAAA,EAAAC,GAAA;UAAA,IAAAD,EAAA;YCZrB1B,EAFJ,CAAAC,cAAA,aAAiB,qBACwF,WAC/F;YAAAD,EAAA,CAAAE,MAAA,eAAQ;YAAAF,EAAA,CAAAG,YAAA,EAAO;YACrBH,EAAA,CAAA4B,UAAA,IAAAC,mCAAA,cAA2B;;YAMzB7B,EAAA,CAAA4B,UAAA,IAAAE,mCAAA,cAAO;YAMX9B,EAAA,CAAAG,YAAA,EAAc;YACdH,EAAA,CAAAC,cAAA,UAAK;YACHD,EAAA,CAAA+B,SAAA,oBAA+B;YAEnC/B,EADE,CAAAG,YAAA,EAAM,EACF;;;YAhBFH,EAAA,CAAAgC,SAAA,GAWC;YAXDhC,EAAA,CAAAiC,aAAA,CAAAjC,EAAA,CAAAkC,WAAA,OAAAP,GAAA,CAAAV,SAAA,YAWC;;;uBDJOnB,YAAY,EAAAqC,EAAA,CAAAC,SAAA,EAAErC,cAAc,EAAAsC,EAAA,CAAAC,UAAA,EAAE1C,YAAY,EAAED,YAAY,EAAA4C,EAAA,CAAAC,UAAA,EAAAD,EAAA,CAAAE,gBAAA;QAAAC,MAAA;MAAA;IAAA;;SAIvD7B,YAAY;AAAA",
       "ignoreList": []
     },
     "_coverageSchema": "1a1c01bbd47fc00a2c39e90264f33305004495a9",
-    "hash": "55dac545fffcc5272e144cf6f921aad6fd08b0e0"
+    "hash": "eae0d351d5d57a9442e080301706db5a38222abb"
   },
   "C:\\Users\\bouch\\Documents\\OpenClassroom\\projet_3_test\\Testez-et-am-liorez-une-application-full-stack\\front\\src\\main.ts": {
     "path": "C:\\Users\\bouch\\Documents\\OpenClassroom\\projet_3_test\\Testez-et-am-liorez-une-application-full-stack\\front\\src\\main.ts",
@@ -16135,7 +16135,7 @@
     },
     "branchMap": {},
     "s": {
-      "0": 1,
+      "0": 8,
       "1": 0
     },
     "f": {

@@ -1,0 +1,7 @@
+{
+  "id": 1,
+  "username": "adminName",
+  "firstName": "adminFirstName",
+  "lastName": "adminLastName",
+  "admin": true
+}
