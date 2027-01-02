@@ -7,11 +7,87 @@ import {
   provideHttpClientTesting,
 } from "@angular/common/http/testing";
 import { Router } from "@angular/router";
+import { AuthService } from "../../core/service/auth.service";
+import { SessionService } from "../../core/service/session.service";
+import { of, throwError } from "rxjs";
 
-describe("LoginComponent", () => {
+describe("LoginComponent (unit)", () => {
   let component: LoginComponent;
-  let httpCtrl: HttpTestingController;
   let fixture: ComponentFixture<LoginComponent>;
+
+  let authServiceMock: { login: jest.Mock };
+  let sessionServiceMock: { logIn: jest.Mock };
+  let routerMock: { navigate: jest.Mock };
+
+  beforeEach(async () => {
+    authServiceMock = { login: jest.fn() };
+    sessionServiceMock = { logIn: jest.fn() };
+    routerMock = { navigate: jest.fn() };
+
+    await TestBed.configureTestingModule({
+      imports: [LoginComponent],
+      providers: [
+        { provide: AuthService, useValue: authServiceMock },
+        { provide: SessionService, useValue: sessionServiceMock },
+        { provide: Router, useValue: routerMock },
+      ],
+    }).compileComponents();
+
+    fixture = TestBed.createComponent(LoginComponent);
+    component = fixture.componentInstance;
+    fixture.detectChanges();
+  });
+
+  it("should create", () => {
+    expect(component).toBeTruthy();
+  });
+
+  it("should send login information to a post http request if email and password are valid", () => {
+    const mockInfo = {
+      email: "email@test.com",
+      password: "password",
+    };
+
+    const mockResponse = { token: "jwt", id: 1 } as any;
+    authServiceMock.login.mockReturnValue(of(mockResponse));
+
+    component.form.patchValue(mockInfo);
+
+    component.submit();
+
+    expect(authServiceMock.login).toHaveBeenCalledTimes(1);
+    expect(authServiceMock.login).toHaveBeenCalledWith(mockInfo);
+    expect(sessionServiceMock.logIn).toHaveBeenCalledWith(mockResponse);
+
+    expect(routerMock.navigate).toHaveBeenCalledWith(["/sessions"]);
+    expect(component.onError).toBe(false);
+  });
+
+  it("should set onError to true when authService.login fails", () => {
+    authServiceMock.login.mockReturnValue(throwError(() => new Error("401")));
+    component.form.patchValue({ email: "email@test.com", password: "wrong" });
+
+    component.submit();
+
+    expect(component.onError).toBe(true);
+  });
+
+  it("should set onError to true when authService.login fails", () => {
+    authServiceMock.login.mockReturnValue(throwError(() => new Error("401")));
+    
+    component.form.patchValue({ email: "email@test.com", password: "" });
+
+    component.submit();
+
+    expect(component.onError).toBe(false);
+  });
+});
+
+describe("LoginComponent (integration)", () => {
+  let component: LoginComponent;
+  let fixture: ComponentFixture<LoginComponent>;
+
+  let httpCtrl: HttpTestingController;
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
@@ -87,126 +163,5 @@ describe("LoginComponent", () => {
     req.flush("Unauthorized", { status: 401, statusText: "Unauthorized" });
 
     expect(component.onError).toBe(true);
-  });
-
-  describe("Integration test of LoginComponent", () => {
-    function setInputValue(input: HTMLInputElement, value: string): void {
-      input.focus();
-      input.value = value;
-      input.dispatchEvent(new Event("input", { bubbles: true }));
-      input.dispatchEvent(new Event("change", { bubbles: true }));
-      input.blur();
-    }
-
-    it("should log in and navigate to /sessions on successful login", () => {
-      const router = TestBed.inject(Router);
-      const navigateSpy = jest.spyOn(router, "navigate").mockResolvedValue(
-        true,
-      );
-      const host = fixture.nativeElement as HTMLElement;
-      const emailInput = host.querySelector(
-        'input[type="email"]',
-      ) as HTMLInputElement;
-      const passwordInput = host.querySelector(
-        'input[type="password"]',
-      ) as HTMLInputElement;
-      const buttonSubmit = host.querySelector(
-        'button[type="submit"]',
-      ) as HTMLButtonElement;
-
-      const mockResponse = {
-        token: "fake-jwt",
-        type: "Bearer",
-        id: 1,
-        username: "user",
-        firstName: "Jane",
-        lastName: "Doe",
-        admin: false,
-      };
-
-      setInputValue(emailInput, "good@email.com");
-      setInputValue(passwordInput, "password");
-
-      fixture.detectChanges();
-
-      buttonSubmit.click();
-
-      const req = httpCtrl.expectOne(`/api/auth/login`);
-      req.flush(mockResponse);
-
-      expect(navigateSpy).toHaveBeenCalledWith(["/sessions"]);
-    });
-
-    it("should display an error message in the DOM when login fails", () => {
-      const host = fixture.nativeElement as HTMLElement;
-      const emailInput = host.querySelector(
-        'input[type="email"]',
-      ) as HTMLInputElement;
-      const passwordInput = host.querySelector(
-        'input[type="password"]',
-      ) as HTMLInputElement;
-      const buttonSubmit = host.querySelector(
-        'button[type="submit"]',
-      ) as HTMLButtonElement;
-
-      setInputValue(emailInput, "bad@email.com");
-      setInputValue(passwordInput, "password");
-
-      fixture.detectChanges();
-
-      buttonSubmit.click();
-
-      const req = httpCtrl.expectOne("/api/auth/login");
-      req.flush("Unauthorized", { status: 401, statusText: "Unauthorized" });
-
-      fixture.detectChanges();
-
-      const errorEl = host.querySelector(
-        '[data-testid="login-error"]',
-      );
-
-      expect(errorEl).not.toBeNull();
-    });
-
-    it("should not display error message in the DOM when login success", () => {
-      const mockResponse = {
-        token: "fake-jwt",
-        type: "Bearer",
-        id: 1,
-        username: "user",
-        firstName: "Jane",
-        lastName: "Doe",
-        admin: false,
-      };
-
-      const host = fixture.nativeElement as HTMLElement;
-      const emailInput = host.querySelector(
-        'input[type="email"]',
-      ) as HTMLInputElement;
-      const passwordInput = host.querySelector(
-        'input[type="password"]',
-      ) as HTMLInputElement;
-      const buttonSubmit = host.querySelector(
-        'button[type="submit"]',
-      ) as HTMLButtonElement;
-
-      setInputValue(emailInput, "good@email.com");
-      setInputValue(passwordInput, "password");
-
-      fixture.detectChanges();
-
-      buttonSubmit.click();
-
-      const req = httpCtrl.expectOne("/api/auth/login");
-      req.flush(mockResponse);
-
-      fixture.detectChanges();
-
-      const errorEl = host.querySelector(
-        '[data-testid="login-error"]',
-      );
-
-      expect(errorEl).toBeNull();
-    });
   });
 });

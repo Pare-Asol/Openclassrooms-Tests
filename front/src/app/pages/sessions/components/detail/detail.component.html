@@ -11,7 +11,7 @@
           </div>
           <div>
             @if (isAdmin) {
-              <button mat-raised-button color="warn" (click)="delete()">
+              <button data-cy="delete" mat-raised-button color="warn" (click)="delete()">
                 <mat-icon>delete</mat-icon>
                 <span class="ml1">Delete</span>
               </button>

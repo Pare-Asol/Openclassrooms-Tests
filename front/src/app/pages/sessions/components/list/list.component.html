@@ -5,7 +5,7 @@
       @if (user!.admin) {
         <button mat-raised-button color="primary" routerLink="create">
           <mat-icon>add</mat-icon>
-          <span class="ml1">Create</span>
+          <span data-cy="create" class="ml1">Create</span>
         </button>
       }
     </mat-card-header>
@@ -29,13 +29,13 @@
           <mat-card-actions>
             <button mat-raised-button color="primary" [routerLink]="['detail',session.id]">
               <mat-icon>search</mat-icon>
-              <span class="ml1">Detail</span>
+              <span data-cy="detail" class="ml1">Detail</span>
             </button>
             @if (user!.admin) {
               <button mat-raised-button color="primary"
                 [routerLink]="['update',session.id]">
                 <mat-icon>edit</mat-icon>
-                <span class="ml1">Edit</span>
+                <span data-cy="edit" class="ml1">Edit</span>
               </button>
             }
           </mat-card-actions>
