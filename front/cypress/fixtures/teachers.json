@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "username": "adminName",
+    "firstName": "adminFirstName",
+    "lastName": "adminLastName",
+    "admin": true
+  },
+  {
+    "id": 2,
+    "username": "adminNameTwo",
+    "firstName": "adminFirstNameTwo",
+    "lastName": "adminLastNameTwo",
+    "admin": true
+  }
+]

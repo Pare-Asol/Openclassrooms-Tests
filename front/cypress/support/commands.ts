@@ -3,12 +3,12 @@
 // with Intellisense and code completion in your
 // IDE or Text Editor.
 // ***********************************************
-// declare namespace Cypress {
-//   interface Chainable<Subject = any> {
-//     customCommand(param: any): typeof customCommand;
-//   }
-// }
-//
+declare namespace Cypress {
+    interface Chainable<Subject = any> {
+        login(email: string, password: string, admin: boolean): Chainable<void>;
+    }
+}
+
 // function customCommand(param: any): void {
 //   console.warn(param);
 // }
@@ -41,3 +41,36 @@
 //
 // -- This will overwrite an existing command --
 // Cypress.Commands.overwrite("visit", (originalFn, url, options) => { ... })
+
+Cypress.Commands.add(
+    "login",
+    (email = "yoga@studio.com", password = "test!1234", admin = false) => {
+        cy.intercept("POST", "/api/auth/login", {
+            fixture: admin ? "admin.json" : "user.json",
+        }).as("login");
+
+        cy.fixture<Record<string, unknown>>("session.json").then((session) => {
+            const now = Date.now();
+            const payload = {
+                ...session,
+                date: now,
+                createdAt: now,
+                updatedAt: now,
+            };
+
+            cy.intercept("GET", "/api/session", {
+                statusCode: 200,
+                body: [payload],
+            }).as("session");
+        });
+
+        cy.visit("/login");
+        cy.get("input[formControlName=email]").type(email);
+        cy.get("input[formControlName=password]").type(password);
+        cy.get('button[type="submit"]').click();
+
+        cy.wait("@login");
+        cy.wait("@session");
+        cy.url().should("include", "/sessions");
+    },
+);
